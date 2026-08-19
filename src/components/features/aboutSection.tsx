@@ -1,3 +1,4 @@
+
 export function AboutSection() {
 
   const skills = [
@@ -5,7 +6,8 @@ export function AboutSection() {
     { skills: "JavaScript" },
     { skills: "React" },
     { skills: "Tailwind CSS" },
-    { skills: "Web Design" },
+    { skills: "UI/UX Design" },
+    { skills: "Responsive Design" },
   ]
 
   return (
@@ -14,7 +16,7 @@ export function AboutSection() {
         relative
         min-h-[calc(100vh-80px)]
         overflow-hidden
-        bg-[#faf8ff]
+        bg-[#07111f]
         px-5
         py-16
         pb-24
@@ -24,7 +26,7 @@ export function AboutSection() {
       "
     >
 
-      {/* Background Decorations */}
+      {/* Background Effects */}
 
       <div
         className="
@@ -34,7 +36,7 @@ export function AboutSection() {
           w-[500px]
           h-[500px]
           rounded-full
-          bg-purple-200/40
+          bg-cyan-400/10
           blur-3xl
         "
       />
@@ -47,11 +49,10 @@ export function AboutSection() {
           w-[500px]
           h-[500px]
           rounded-full
-          bg-pink-200/40
+          bg-blue-600/10
           blur-3xl
         "
       />
-
 
       {/* Main Container */}
 
@@ -73,7 +74,7 @@ export function AboutSection() {
             sm:flex-row
             sm:items-end
             sm:justify-between
-            gap-5
+            gap-6
             mb-12
           "
         >
@@ -84,9 +85,9 @@ export function AboutSection() {
               className="
                 text-sm
                 uppercase
-                tracking-[0.25em]
+                tracking-[0.3em]
                 font-semibold
-                text-purple-600
+                text-cyan-400
               "
             >
               Get to know me
@@ -100,18 +101,17 @@ export function AboutSection() {
                 lg:text-7xl
                 font-black
                 leading-none
-                text-slate-900
+                text-white
               "
             >
               About
 
-              <span className="text-purple-600">
+              <span className="text-cyan-400">
                 {" "}Me
               </span>
             </h1>
 
           </div>
-
 
           <div
             className="
@@ -120,7 +120,9 @@ export function AboutSection() {
               w-40
               h-1
               rounded-full
-              bg-purple-200
+              bg-gradient-to-r
+              from-cyan-400
+              to-blue-600
               mb-3
             "
           />
@@ -134,24 +136,24 @@ export function AboutSection() {
           className="
             grid
             grid-cols-1
-            lg:grid-cols-[1.4fr_0.6fr]
+            lg:grid-cols-[1.5fr_0.8fr]
             gap-6
           "
         >
 
-          {/* Main Introduction */}
+          {/* Introduction */}
 
           <div
             className="
               rounded-[2rem]
-              bg-white
+              bg-slate-900
               border
-              border-purple-100
+              border-slate-800
               p-7
               sm:p-9
-              shadow-[0_15px_40px_rgba(88,28,135,0.08)]
+              shadow-[0_20px_50px_rgba(0,0,0,0.25)]
               hover:-translate-y-1
-              hover:shadow-[0_20px_50px_rgba(88,28,135,0.12)]
+              hover:border-cyan-400/30
               transition-all
               duration-300
             "
@@ -174,8 +176,10 @@ export function AboutSection() {
                   items-center
                   justify-center
                   rounded-2xl
-                  bg-purple-100
-                  text-purple-600
+                  bg-cyan-400/10
+                  border
+                  border-cyan-400/20
+                  text-cyan-400
                   font-bold
                 "
               >
@@ -189,7 +193,7 @@ export function AboutSection() {
                     text-xs
                     uppercase
                     tracking-widest
-                    text-purple-500
+                    text-cyan-400
                     font-semibold
                   "
                 >
@@ -201,7 +205,7 @@ export function AboutSection() {
                     text-2xl
                     sm:text-3xl
                     font-bold
-                    text-slate-900
+                    text-white
                   "
                 >
                   Who I Am
@@ -217,24 +221,24 @@ export function AboutSection() {
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-600
+                text-slate-300
               "
             >
               Hello! My name is{" "}
 
-              <b className="text-purple-600">
-                Carms
+              <b className="text-cyan-400">
+                Justine Sumalinog
               </b>
 
               . I am a{" "}
 
-              <b className="text-slate-900">
+              <b className="text-white">
                 BSIT student
               </b>
 
               {" "}at{" "}
 
-              <b className="text-purple-600">
+              <b className="text-cyan-400">
                 Cordova Public College
               </b>.
             </p>
@@ -246,13 +250,14 @@ export function AboutSection() {
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-500
+                text-slate-400
               "
             >
-              I enjoy learning about technology and creating
-              websites. I like exploring different ideas and
-              improving my skills through school projects and
-              personal practice.
+              I am passionate about technology and web
+              development. I enjoy creating websites,
+              experimenting with new ideas, and improving
+              my skills through projects and continuous
+              learning.
             </p>
 
           </div>
@@ -262,12 +267,16 @@ export function AboutSection() {
 
           <div
             className="
+              relative
+              overflow-hidden
               rounded-[2rem]
-              bg-purple-600
+              bg-gradient-to-br
+              from-cyan-500
+              to-blue-600
               p-7
               sm:p-9
               text-white
-              shadow-[0_20px_50px_rgba(124,58,237,0.2)]
+              shadow-[0_20px_50px_rgba(34,211,238,0.12)]
               hover:-translate-y-1
               transition-all
               duration-300
@@ -276,73 +285,93 @@ export function AboutSection() {
 
             <div
               className="
-                flex
-                items-center
-                gap-4
-                mb-7
+                absolute
+                -right-16
+                -top-16
+                w-40
+                h-40
+                rounded-full
+                bg-white/10
+              "
+            />
+
+            <div
+              className="
+                relative
+                z-10
               "
             >
 
               <div
                 className="
-                  w-12
-                  h-12
                   flex
                   items-center
-                  justify-center
-                  rounded-2xl
-                  bg-white/15
-                  border
-                  border-white/20
-                  font-bold
+                  gap-4
+                  mb-7
                 "
               >
-                02
-              </div>
 
-              <div>
-
-                <p
+                <div
                   className="
-                    text-xs
-                    uppercase
-                    tracking-widest
-                    text-purple-200
-                    font-semibold
-                  "
-                >
-                  Focus
-                </p>
-
-                <h2
-                  className="
-                    text-2xl
-                    sm:text-3xl
+                    w-12
+                    h-12
+                    flex
+                    items-center
+                    justify-center
+                    rounded-2xl
+                    bg-white/10
+                    border
+                    border-white/20
                     font-bold
                   "
                 >
-                  What I Do
-                </h2>
+                  02
+                </div>
+
+                <div>
+
+                  <p
+                    className="
+                      text-xs
+                      uppercase
+                      tracking-widest
+                      text-cyan-100
+                      font-semibold
+                    "
+                  >
+                    Focus
+                  </p>
+
+                  <h2
+                    className="
+                      text-2xl
+                      sm:text-3xl
+                      font-bold
+                    "
+                  >
+                    What I Do
+                  </h2>
+
+                </div>
 
               </div>
 
+
+              <p
+                className="
+                  text-base
+                  sm:text-lg
+                  leading-8
+                  text-cyan-50
+                "
+              >
+                I focus on front-end web development,
+                responsive layouts, and user-friendly
+                interfaces. I enjoy turning ideas into
+                clean and functional websites.
+              </p>
+
             </div>
-
-
-            <p
-              className="
-                text-base
-                sm:text-lg
-                leading-8
-                text-purple-50
-              "
-            >
-              I focus on web development and creating
-              simple, responsive, and user-friendly
-              websites. I also enjoy learning modern
-              technologies and applying them to different
-              projects.
-            </p>
 
           </div>
 
@@ -369,7 +398,7 @@ export function AboutSection() {
                   sm:text-sm
                   uppercase
                   tracking-[0.2em]
-                  text-purple-600
+                  text-cyan-400
                   font-semibold
                 "
               >
@@ -382,7 +411,7 @@ export function AboutSection() {
                   text-3xl
                   sm:text-4xl
                   font-bold
-                  text-slate-900
+                  text-white
                 "
               >
                 My Skills
@@ -395,7 +424,7 @@ export function AboutSection() {
                 flex-1
                 h-px
                 bg-gradient-to-r
-                from-purple-200
+                from-cyan-400/40
                 to-transparent
               "
             />
@@ -409,7 +438,7 @@ export function AboutSection() {
               grid
               grid-cols-2
               sm:grid-cols-3
-              lg:grid-cols-5
+              lg:grid-cols-6
               gap-4
             "
           >
@@ -423,28 +452,21 @@ export function AboutSection() {
                   flex
                   items-center
                   justify-center
-
                   rounded-2xl
-
-                  bg-white
+                  bg-slate-900
                   border
-                  border-purple-100
-
+                  border-slate-800
                   px-4
                   py-3
-
                   text-center
                   font-semibold
-                  text-slate-600
-
+                  text-slate-300
                   shadow-sm
-
-                  hover:bg-purple-600
-                  hover:text-white
-                  hover:border-purple-600
+                  hover:bg-cyan-400
+                  hover:text-slate-950
+                  hover:border-cyan-400
                   hover:-translate-y-1
-                  hover:shadow-[0_15px_30px_rgba(124,58,237,0.15)]
-
+                  hover:shadow-[0_15px_30px_rgba(34,211,238,0.15)]
                   transition-all
                   duration-300
                 "
@@ -467,12 +489,12 @@ export function AboutSection() {
             mt-14
             overflow-hidden
             rounded-[2rem]
-            bg-white
+            bg-slate-900
             border
-            border-purple-100
+            border-slate-800
             p-7
             sm:p-10
-            shadow-[0_15px_40px_rgba(88,28,135,0.08)]
+            shadow-[0_20px_50px_rgba(0,0,0,0.25)]
           "
         >
 
@@ -484,7 +506,20 @@ export function AboutSection() {
               w-56
               h-56
               rounded-full
-              bg-purple-100
+              bg-cyan-400/10
+              blur-3xl
+            "
+          />
+
+          <div
+            className="
+              absolute
+              -left-20
+              -bottom-20
+              w-40
+              h-40
+              rounded-full
+              bg-blue-600/10
               blur-3xl
             "
           />
@@ -502,7 +537,7 @@ export function AboutSection() {
                 sm:text-sm
                 uppercase
                 tracking-[0.2em]
-                text-purple-600
+                text-cyan-400
                 font-semibold
               "
             >
@@ -515,7 +550,7 @@ export function AboutSection() {
                 text-3xl
                 sm:text-4xl
                 font-bold
-                text-slate-900
+                text-white
               "
             >
               My Goal
@@ -528,13 +563,15 @@ export function AboutSection() {
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-500
+                text-slate-400
               "
             >
-              My goal is to continue improving my programming
-              and web development skills. I want to build
-              websites that are useful, responsive, and easy
-              to use while continuing to learn new technologies.
+              My goal is to become a skilled web developer
+              who can create modern, responsive, and
+              accessible digital experiences. I want to
+              continue learning new technologies, improve
+              my problem-solving abilities, and build
+              projects that are both useful and meaningful.
             </p>
 
           </div>

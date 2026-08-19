@@ -1,3 +1,4 @@
+
 export function Footer() {
   return (
     <footer
@@ -9,13 +10,13 @@ export function Footer() {
         w-full
         min-h-16
 
-        bg-white/90
+        bg-[#07111f]/95
         backdrop-blur-xl
 
         border-t
-        border-purple-100
+        border-slate-800
 
-        shadow-[0_-4px_25px_rgba(88,28,135,0.08)]
+        shadow-[0_-5px_30px_rgba(0,0,0,0.25)]
 
         px-5
         py-3
@@ -24,7 +25,7 @@ export function Footer() {
 
       <div
         className="
-          max-w-[1150px]
+          max-w-[1200px]
           mx-auto
           min-h-10
 
@@ -46,7 +47,7 @@ export function Footer() {
 
         <p
           className="
-            text-slate-400
+            text-slate-500
             text-xs
             sm:text-sm
             font-medium
@@ -54,18 +55,18 @@ export function Footer() {
             transition-colors
             duration-300
 
-            hover:text-purple-600
+            hover:text-cyan-400
           "
         >
           © 2026{" "}
 
           <span
             className="
-              text-purple-600
+              text-cyan-400
               font-semibold
             "
           >
-            Carms
+            Justine Sumalinog
           </span>
         </p>
 
@@ -74,24 +75,35 @@ export function Footer() {
 
         <p
           className="
-            text-slate-400
+            text-slate-500
             text-xs
             sm:text-sm
             font-medium
           "
         >
-          BSIT 3-D
+          BSIT
 
           <span
             className="
-              text-purple-500
+              text-cyan-400
               mx-2
             "
           >
-            |
+            •
           </span>
 
           Cordova Public College
+
+          <span
+            className="
+              text-cyan-400
+              mx-2
+            "
+          >
+            •
+          </span>
+
+          Web Developer
         </p>
 
       </div>

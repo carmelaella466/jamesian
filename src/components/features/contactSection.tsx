@@ -1,3 +1,4 @@
+
 import { SubmitButton } from "@/assets/submitbutton"
 
 export function ContactSection() {
@@ -7,22 +8,16 @@ export function ContactSection() {
     px-5
     py-3.5
     rounded-xl
-
     border
-    border-purple-100
-
-    bg-purple-50/50
-
-    text-slate-800
-    placeholder:text-slate-400
-
+    border-slate-700
+    bg-slate-800/70
+    text-white
+    placeholder:text-slate-500
     outline-none
-
-    focus:border-purple-500
+    focus:border-cyan-400
     focus:ring-2
-    focus:ring-purple-500/10
-    focus:bg-white
-
+    focus:ring-cyan-400/10
+    focus:bg-slate-800
     transition-all
     duration-300
   `
@@ -33,20 +28,17 @@ export function ContactSection() {
         relative
         min-h-[calc(100vh-80px)]
         overflow-hidden
-
-        bg-[#faf8ff]
-
+        bg-[#07111f]
         px-5
         py-16
         pb-24
-
         sm:px-8
         lg:px-16
         xl:px-24
       "
     >
 
-      {/* Background Decorations */}
+      {/* Background Effects */}
 
       <div
         className="
@@ -56,7 +48,7 @@ export function ContactSection() {
           w-[550px]
           h-[550px]
           rounded-full
-          bg-purple-200/40
+          bg-cyan-400/10
           blur-3xl
         "
       />
@@ -69,11 +61,10 @@ export function ContactSection() {
           w-[550px]
           h-[550px]
           rounded-full
-          bg-pink-200/40
+          bg-blue-600/10
           blur-3xl
         "
       />
-
 
       {/* Main Container */}
 
@@ -81,271 +72,316 @@ export function ContactSection() {
         className="
           relative
           z-10
-          max-w-[1100px]
+          max-w-[1150px]
           mx-auto
         "
       >
+
+        {/* Heading */}
+
+        <div
+          className="
+            mb-12
+            text-center
+          "
+        >
+
+          <p
+            className="
+              text-sm
+              uppercase
+              tracking-[0.3em]
+              font-semibold
+              text-cyan-400
+            "
+          >
+            Get In Touch
+          </p>
+
+          <h1
+            className="
+              mt-4
+              text-4xl
+              sm:text-5xl
+              lg:text-6xl
+              font-black
+              text-white
+            "
+          >
+            Let's Work
+            <span className="text-cyan-400"> Together.</span>
+          </h1>
+
+          <p
+            className="
+              mt-5
+              max-w-[650px]
+              mx-auto
+              text-slate-400
+              leading-7
+            "
+          >
+            Have a project idea, question, or opportunity?
+            I'd love to hear from you. Send me a message
+            and let's create something meaningful together.
+          </p>
+
+        </div>
+
+
+        {/* Contact Card */}
 
         <div
           className="
             grid
             grid-cols-1
-            lg:grid-cols-[40%_60%]
-
+            lg:grid-cols-[38%_62%]
             overflow-hidden
             rounded-[2rem]
-
-            bg-white
-
             border
-            border-purple-100
-
-            shadow-[0_20px_60px_rgba(88,28,135,0.1)]
+            border-slate-800
+            bg-slate-900/80
+            shadow-[0_25px_80px_rgba(0,0,0,0.35)]
           "
         >
 
-          {/* LEFT INFORMATION */}
+          {/* LEFT SIDE */}
 
           <div
             className="
               relative
-
               px-7
               py-12
-
               sm:px-10
-
               lg:px-12
               lg:py-14
-
-              bg-purple-600
-
+              bg-gradient-to-br
+              from-cyan-500
+              to-blue-600
               text-white
+              overflow-hidden
             "
           >
 
-            <p
-              className="
-                text-sm
-                uppercase
-                tracking-[0.25em]
-                font-semibold
-                text-purple-200
-              "
-            >
-              Contact
-            </p>
-
-
-            <h1
-              className="
-                mt-4
-                text-5xl
-                sm:text-6xl
-                font-black
-                leading-none
-              "
-            >
-              Let's
-
-              <span
-                className="
-                  block
-                  mt-2
-                  text-purple-200
-                "
-              >
-                Connect
-              </span>
-            </h1>
-
-
-            <p
-              className="
-                mt-7
-                text-base
-                sm:text-lg
-                leading-8
-                text-purple-50
-              "
-            >
-              If you have a question, project idea, or
-              simply want to get in touch, you can send
-              me a message through the form.
-            </p>
-
-
-            {/* Information Cards */}
+            {/* Decorative Circle */}
 
             <div
               className="
-                mt-10
-                space-y-4
+                absolute
+                -top-20
+                -right-20
+                w-52
+                h-52
+                rounded-full
+                bg-white/10
               "
-            >
+            />
 
-              {/* Name */}
+            <div
+              className="
+                absolute
+                -bottom-24
+                -left-24
+                w-64
+                h-64
+                rounded-full
+                bg-slate-950/10
+              "
+            />
 
-              <div
+            <div className="relative z-10">
+
+              <p
                 className="
-                  p-4
-                  rounded-xl
-
-                  bg-white/10
-
-                  border
-                  border-white/15
-
-                  hover:bg-white/15
-
-                  transition-all
-                  duration-300
+                  text-xs
+                  uppercase
+                  tracking-[0.25em]
+                  font-bold
+                  text-cyan-100
                 "
               >
+                Contact Information
+              </p>
 
-                <p
-                  className="
-                    text-[11px]
-                    uppercase
-                    tracking-[0.2em]
-                    text-purple-200
-                    font-semibold
-                  "
-                >
-                  Name
-                </p>
-
-                <p
-                  className="
-                    mt-1
-                    font-semibold
-                  "
-                >
-                  Carms
-                </p>
-
-              </div>
-
-
-              {/* Course */}
-
-              <div
+              <h2
                 className="
-                  p-4
-                  rounded-xl
-
-                  bg-white/10
-
-                  border
-                  border-white/15
-
-                  hover:bg-white/15
-
-                  transition-all
-                  duration-300
+                  mt-5
+                  text-4xl
+                  sm:text-5xl
+                  font-black
+                  leading-tight
                 "
               >
+                Say
+                <span className="block text-slate-950">
+                  Hello!
+                </span>
+              </h2>
 
-                <p
-                  className="
-                    text-[11px]
-                    uppercase
-                    tracking-[0.2em]
-                    text-purple-200
-                    font-semibold
-                  "
-                >
-                  Course
-                </p>
-
-                <p
-                  className="
-                    mt-1
-                    font-semibold
-                  "
-                >
-                  BSIT 3-D
-                </p>
-
-              </div>
-
-
-              {/* School */}
-
-              <div
+              <p
                 className="
-                  p-4
-                  rounded-xl
-
-                  bg-white/10
-
-                  border
-                  border-white/15
-
-                  hover:bg-white/15
-
-                  transition-all
-                  duration-300
+                  mt-6
+                  text-sm
+                  sm:text-base
+                  leading-7
+                  text-cyan-50
                 "
               >
+                I'm Justine Sumalinog, a BSIT student
+                passionate about web development,
+                technology, and creating useful digital
+                experiences.
+              </p>
 
-                <p
+
+              {/* Information */}
+
+              <div className="mt-10 space-y-4">
+
+                {/* Name */}
+
+                <div
                   className="
-                    text-[11px]
-                    uppercase
-                    tracking-[0.2em]
-                    text-purple-200
-                    font-semibold
+                    rounded-xl
+                    bg-white/10
+                    border
+                    border-white/20
+                    p-4
+                    backdrop-blur-sm
                   "
                 >
-                  School
-                </p>
 
-                <p
+                  <p
+                    className="
+                      text-[10px]
+                      uppercase
+                      tracking-[0.2em]
+                      text-cyan-100
+                      font-bold
+                    "
+                  >
+                    Name
+                  </p>
+
+                  <p className="mt-1 font-bold">
+                    Justine Sumalinog
+                  </p>
+
+                </div>
+
+
+                {/* Course */}
+
+                <div
                   className="
-                    mt-1
-                    font-semibold
+                    rounded-xl
+                    bg-white/10
+                    border
+                    border-white/20
+                    p-4
+                    backdrop-blur-sm
                   "
                 >
-                  Cordova Public College
-                </p>
+
+                  <p
+                    className="
+                      text-[10px]
+                      uppercase
+                      tracking-[0.2em]
+                      text-cyan-100
+                      font-bold
+                    "
+                  >
+                    Course
+                  </p>
+
+                  <p className="mt-1 font-bold">
+                    BSIT
+                  </p>
+
+                </div>
+
+
+                {/* School */}
+
+                <div
+                  className="
+                    rounded-xl
+                    bg-white/10
+                    border
+                    border-white/20
+                    p-4
+                    backdrop-blur-sm
+                  "
+                >
+
+                  <p
+                    className="
+                      text-[10px]
+                      uppercase
+                      tracking-[0.2em]
+                      text-cyan-100
+                      font-bold
+                    "
+                  >
+                    School
+                  </p>
+
+                  <p className="mt-1 font-bold">
+                    Cordova Public College
+                  </p>
+
+                </div>
+
+
+                {/* Field */}
+
+                <div
+                  className="
+                    rounded-xl
+                    bg-white/10
+                    border
+                    border-white/20
+                    p-4
+                    backdrop-blur-sm
+                  "
+                >
+
+                  <p
+                    className="
+                      text-[10px]
+                      uppercase
+                      tracking-[0.2em]
+                      text-cyan-100
+                      font-bold
+                    "
+                  >
+                    Specialization
+                  </p>
+
+                  <p className="mt-1 font-bold">
+                    Web Development
+                  </p>
+
+                </div>
 
               </div>
 
             </div>
 
-
-            {/* Decoration */}
-
-            <div
-              className="
-                absolute
-                bottom-8
-                left-12
-
-                w-20
-                h-1
-
-                rounded-full
-
-                bg-purple-300
-              "
-            />
-
           </div>
 
 
-          {/* RIGHT FORM */}
+          {/* RIGHT SIDE FORM */}
 
           <div
             className="
               px-7
               py-12
-
               sm:px-10
-
               lg:px-14
               lg:py-14
+              bg-slate-900
             "
           >
 
@@ -356,22 +392,22 @@ export function ContactSection() {
                   text-2xl
                   sm:text-3xl
                   font-bold
-                  text-slate-900
+                  text-white
                 "
               >
-                Send a Message
+                Send Me a Message
               </p>
 
               <p
                 className="
                   mt-2
-                  text-slate-500
                   text-sm
                   sm:text-base
+                  text-slate-500
                 "
               >
-                Fill out the form below and send me
-                your message.
+                Complete the form and I'll get back to
+                you as soon as possible.
               </p>
 
             </div>
@@ -405,11 +441,9 @@ export function ContactSection() {
                     className="
                       block
                       mb-2
-
                       text-sm
                       font-semibold
-
-                      text-slate-700
+                      text-slate-300
                     "
                   >
                     First Name
@@ -417,7 +451,7 @@ export function ContactSection() {
 
                   <input
                     type="text"
-                    placeholder="First name"
+                    placeholder="Your first name"
                     className={input}
                   />
 
@@ -430,11 +464,9 @@ export function ContactSection() {
                     className="
                       block
                       mb-2
-
                       text-sm
                       font-semibold
-
-                      text-slate-700
+                      text-slate-300
                     "
                   >
                     Last Name
@@ -442,7 +474,7 @@ export function ContactSection() {
 
                   <input
                     type="text"
-                    placeholder="Last name"
+                    placeholder="Your last name"
                     className={input}
                   />
 
@@ -459,11 +491,9 @@ export function ContactSection() {
                   className="
                     block
                     mb-2
-
                     text-sm
                     font-semibold
-
-                    text-slate-700
+                    text-slate-300
                   "
                 >
                   Email Address
@@ -471,7 +501,32 @@ export function ContactSection() {
 
                 <input
                   type="email"
-                  placeholder="example@email.com"
+                  placeholder="you@example.com"
+                  className={input}
+                />
+
+              </div>
+
+
+              {/* Subject */}
+
+              <div>
+
+                <label
+                  className="
+                    block
+                    mb-2
+                    text-sm
+                    font-semibold
+                    text-slate-300
+                  "
+                >
+                  Subject
+                </label>
+
+                <input
+                  type="text"
+                  placeholder="What would you like to discuss?"
                   className={input}
                 />
 
@@ -486,11 +541,9 @@ export function ContactSection() {
                   className="
                     block
                     mb-2
-
                     text-sm
                     font-semibold
-
-                    text-slate-700
+                    text-slate-300
                   "
                 >
                   Message
@@ -498,7 +551,7 @@ export function ContactSection() {
 
                 <textarea
                   rows={6}
-                  placeholder="Write your message..."
+                  placeholder="Write your message here..."
                   className={`${input} resize-none`}
                 />
 
@@ -532,3 +585,4 @@ export function ContactSection() {
     </section>
   )
 }
+

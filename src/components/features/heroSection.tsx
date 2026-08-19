@@ -1,4 +1,5 @@
-import carmela from "@/components/images/carmela.jpg"
+
+import justine from "@/components/images/justine.jfif"
 import instagram from "@/components/images/instagram.svg"
 import facebook from "@/components/images/facebook.webp"
 import tiktok from "@/components/images/tiktok.png"
@@ -10,15 +11,15 @@ export function HomeSectiom() {
     flex
     items-center
     justify-center
-    w-10
-    h-10
-    rounded-full
-    bg-white
+    w-11
+    h-11
+    rounded-xl
+    bg-slate-800
     border
-    border-purple-200
-    shadow-sm
-    hover:bg-purple-600
-    hover:border-purple-600
+    border-slate-700
+    shadow-lg
+    hover:bg-cyan-500
+    hover:border-cyan-400
     hover:-translate-y-1
     transition-all
     duration-300
@@ -34,26 +35,26 @@ export function HomeSectiom() {
         relative
         min-h-[calc(100vh-80px)]
         overflow-hidden
-        bg-[#faf8ff]
+        bg-[#07111f]
         px-5
-        py-14
+        py-16
         sm:px-8
         lg:px-16
         xl:px-24
       "
     >
 
-      {/* Background Shapes */}
+      {/* Background Effects */}
 
       <div
         className="
           absolute
-          -top-32
-          -left-32
-          w-[450px]
-          h-[450px]
+          -top-40
+          -right-40
+          w-[500px]
+          h-[500px]
           rounded-full
-          bg-purple-200/40
+          bg-cyan-500/10
           blur-3xl
         "
       />
@@ -62,11 +63,26 @@ export function HomeSectiom() {
         className="
           absolute
           -bottom-40
-          -right-40
+          -left-40
           w-[500px]
           h-[500px]
           rounded-full
-          bg-pink-200/40
+          bg-blue-600/10
+          blur-3xl
+        "
+      />
+
+      <div
+        className="
+          absolute
+          top-1/2
+          left-1/2
+          w-[300px]
+          h-[300px]
+          -translate-x-1/2
+          -translate-y-1/2
+          rounded-full
+          bg-cyan-400/5
           blur-3xl
         "
       />
@@ -77,7 +93,7 @@ export function HomeSectiom() {
         className="
           relative
           z-10
-          max-w-[1150px]
+          max-w-[1200px]
           min-h-[650px]
           mx-auto
           flex
@@ -90,162 +106,38 @@ export function HomeSectiom() {
             w-full
             grid
             grid-cols-1
-            lg:grid-cols-[45%_55%]
-            gap-14
-            lg:gap-20
+            lg:grid-cols-[55%_45%]
+            gap-16
+            lg:gap-10
             items-center
           "
         >
-
-          {/* IMAGE */}
-
-          <div
-            className="
-              order-1
-              flex
-              justify-center
-              lg:justify-start
-            "
-          >
-
-            <div
-              className="
-                relative
-                w-[280px]
-                h-[360px]
-                sm:w-[340px]
-                sm:h-[430px]
-              "
-            >
-
-              <div
-                className="
-                  absolute
-                  -top-5
-                  -left-5
-                  w-full
-                  h-full
-                  rounded-[2rem]
-                  bg-purple-600
-                  rotate-[-6deg]
-                "
-              />
-
-              <div
-                className="
-                  relative
-                  w-full
-                  h-full
-                  rounded-[2rem]
-                  overflow-hidden
-                  border-8
-                  border-white
-                  bg-white
-                  shadow-[0_25px_60px_rgba(88,28,135,0.2)]
-                  rotate-2
-                "
-              >
-
-                <img
-                  src={carmela}
-                  alt="Carmela "
-                  className="
-                    w-full
-                    h-full
-                    object-cover
-                    hover:scale-105
-                    transition-transform
-                    duration-700
-                  "
-                />
-
-              </div>
-
-              {/* Floating Card */}
-
-              <div
-                className="
-                  absolute
-                  -bottom-7
-                  -right-8
-                  sm:-right-12
-                  px-5
-                  py-4
-                  rounded-2xl
-                  bg-white
-                  border
-                  border-purple-100
-                  shadow-xl
-                "
-              >
-
-                <p
-                  className="
-                    text-xs
-                    uppercase
-                    tracking-widest
-                    text-purple-500
-                    font-semibold
-                  "
-                >
-                  Currently
-                </p>
-
-                <p
-                  className="
-                    mt-1
-                    text-sm
-                    font-bold
-                    text-slate-800
-                  "
-                >
-                  Learning & Building
-                </p>
-
-              </div>
-
-              {/* Decoration */}
-
-              <div
-                className="
-                  absolute
-                  -top-8
-                  -right-8
-                  w-16
-                  h-16
-                  rounded-full
-                  border-[10px]
-                  border-pink-300
-                "
-              />
-
-            </div>
-
-          </div>
-
 
           {/* CONTENT */}
 
           <div
             className="
               order-2
+              lg:order-1
               text-center
               lg:text-left
             "
           >
 
-            {/* Label */}
+            {/* Small Label */}
 
             <div
               className="
                 inline-flex
                 items-center
-                gap-2
+                gap-3
                 px-4
                 py-2
                 rounded-full
-                bg-purple-100
-                text-purple-600
+                bg-cyan-400/10
+                border
+                border-cyan-400/20
+                text-cyan-400
                 text-sm
                 font-semibold
               "
@@ -256,65 +148,78 @@ export function HomeSectiom() {
                   w-2
                   h-2
                   rounded-full
-                  bg-purple-600
+                  bg-cyan-400
+                  shadow-[0_0_12px_rgba(34,211,238,0.8)]
                 "
               />
 
-              Welcome to my portfolio
+              Available for Opportunities
 
             </div>
-
 
             {/* Heading */}
 
             <h1
               className="
-                mt-6
+                mt-7
                 text-5xl
                 sm:text-6xl
                 lg:text-7xl
                 font-black
                 leading-[0.95]
                 tracking-tight
-                text-slate-900
+                text-white
               "
             >
-              Hi, I'm
+
+              Hello, I'm
 
               <span
                 className="
                   block
                   mt-3
-                  text-purple-600
+                  text-cyan-400
                 "
               >
-                Carmela Autentico
+                Justine Sumalinog
               </span>
 
             </h1>
 
+            {/* Subtitle */}
+
+            <h2
+              className="
+                mt-6
+                text-xl
+                sm:text-2xl
+                font-semibold
+                text-slate-300
+              "
+            >
+              BSIT Student & Aspiring Web Developer
+            </h2>
 
             {/* Description */}
 
             <p
               className="
-                mt-7
+                mt-6
                 max-w-[620px]
                 mx-auto
                 lg:mx-0
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-500
+                text-slate-400
               "
             >
-              I am a BSIT student who enjoys creating websites,
-              learning new technologies, and turning simple ideas
-              into useful digital experiences.
+              I enjoy building modern and responsive websites,
+              exploring new technologies, and transforming ideas
+              into simple and meaningful digital experiences.
             </p>
 
-
-            {/* Course */}
+            {/* Information */}
 
             <div
               className="
@@ -333,16 +238,16 @@ export function HomeSectiom() {
                   px-4
                   py-2
                   rounded-lg
-                  bg-slate-900
-                  text-white
+                  bg-cyan-400
+                  text-slate-950
                   text-sm
-                  font-semibold
+                  font-bold
                 "
               >
-                BSIT 3-D
+                BSIT Student
               </span>
 
-              <span className="text-slate-400">
+              <span className="text-slate-600">
                 /
               </span>
 
@@ -350,16 +255,15 @@ export function HomeSectiom() {
                 className="
                   text-sm
                   font-medium
-                  text-slate-500
+                  text-slate-400
                 "
               >
-                Web Development
+                Front-End Development
               </span>
 
             </div>
 
-
-            {/* Button and Social Links */}
+            {/* Buttons & Social Links */}
 
             <div
               className="
@@ -380,17 +284,17 @@ export function HomeSectiom() {
                   px-7
                   py-3
                   rounded-xl
-                  bg-purple-600
-                  text-white
+                  bg-cyan-400
+                  text-slate-950
                   font-bold
-                  shadow-[0_10px_30px_rgba(124,58,237,0.25)]
-                  hover:bg-purple-700
+                  shadow-[0_10px_30px_rgba(34,211,238,0.2)]
+                  hover:bg-cyan-300
                   hover:-translate-y-1
-                  hover:shadow-[0_15px_35px_rgba(124,58,237,0.35)]
+                  hover:shadow-[0_15px_35px_rgba(34,211,238,0.3)]
                   transition-all
                   duration-300
                 "
-                buttontext="View My Work"
+                buttontext="Explore My Work"
               />
 
               <div
@@ -401,7 +305,7 @@ export function HomeSectiom() {
               >
 
                 <a
-                  href="https://www.instagram.com/wths_ella?igsh=ZHZwMDkxd213M2x4"
+                  href="https://www.instagram.com/justinekensumalinog?igsh=MWQzMm42b2c4Yjg5MA=="
                   target="_blank"
                   rel="noopener noreferrer"
                   className={socialStyle}
@@ -414,7 +318,7 @@ export function HomeSectiom() {
                 </a>
 
                 <a
-                  href="https://www.facebook.com/carmelaauthentico"
+                  href="https://www.facebook.com/profile.php?id=61591651192341"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={socialStyle}
@@ -427,7 +331,7 @@ export function HomeSectiom() {
                 </a>
 
                 <a
-                  href="https://www.tiktok.com/@carmelaellasix?_r=1&_d=secCgYIASAHKAESPgo8YbrMXzzOWJ8NDtbDZeXlA2RKNt9EL6j4DXIUFTd8eBvZZAVbnZB6pU8xM98u3opcSQmIJvTHqQNLm%2FVSGgA%3D&_svg=1&checksum=43454bd26718a2c0c2251ed3597fb5f715975d25352f026d772636f2a68130a6&item_author_type=2&panel_source_v2=share_panel&reflow_sign_scene=7&rgssign=8.1.azURjurhLa32wmx-eyUQpA&sec_uid=MS4wLjABAAAA8Bdntcwz3dIUy9m3SoJJ82RQfEn4ThfJATa-7B9XIeJsPr8RLXnHS9B_FjRtdsJ0&sec_user_id=MS4wLjABAAAAySRQRrWaGOja7dTm2MqNvOD87RpWyL2PEfMZnISA6Eok6FJ--vPEcTOxUI3BS-mm&share_app_id=1180&share_author_id=7146425600605324289&share_enter_from=others_homepage&share_link_id=A8BE4F2B-59A6-4591-ADEF-BBD05E6B0ED4&share_region=PH&share_scene=1&sharer_language=en&social_share_type=5&source=h5_t&timestamp=1787111328&tt_from=copy&u_code=die5lmk43di31b&ug_btm=b0%2Cb5836&user_id=6960522029876691970&utm_campaign=client_share&utm_medium=ios&utm_source=copy"
+                  href="https://www.tiktok.com/@justinebieber.94?_r=1&_t=ZS-990H0pgdYnP"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={socialStyle}
@@ -443,7 +347,6 @@ export function HomeSectiom() {
 
             </div>
 
-
             {/* Bottom Information */}
 
             <div
@@ -451,7 +354,7 @@ export function HomeSectiom() {
                 mt-10
                 pt-6
                 border-t
-                border-purple-100
+                border-slate-800
                 flex
                 flex-wrap
                 justify-center
@@ -459,7 +362,7 @@ export function HomeSectiom() {
                 gap-x-8
                 gap-y-3
                 text-sm
-                text-slate-400
+                text-slate-500
               "
             >
 
@@ -468,8 +371,183 @@ export function HomeSectiom() {
               </span>
 
               <span>
-                Aspiring Web Developer
+                Building Digital Experiences
               </span>
+
+            </div>
+
+          </div>
+
+
+          {/* IMAGE */}
+
+          <div
+            className="
+              order-1
+              lg:order-2
+              flex
+              justify-center
+              lg:justify-end
+            "
+          >
+
+            <div
+              className="
+                relative
+                w-[270px]
+                h-[340px]
+                sm:w-[330px]
+                sm:h-[420px]
+                lg:w-[350px]
+                lg:h-[440px]
+              "
+            >
+
+              {/* Glow */}
+
+              <div
+                className="
+                  absolute
+                  inset-0
+                  rounded-[2rem]
+                  bg-cyan-400/20
+                  blur-2xl
+                  scale-105
+                "
+              />
+
+              {/* Outer Frame */}
+
+              <div
+                className="
+                  absolute
+                  -top-4
+                  -right-4
+                  w-full
+                  h-full
+                  rounded-[2rem]
+                  border-2
+                  border-cyan-400/40
+                "
+              />
+
+              {/* Image */}
+
+              <div
+                className="
+                  relative
+                  w-full
+                  h-full
+                  rounded-[2rem]
+                  overflow-hidden
+                  border
+                  border-slate-700
+                  bg-slate-900
+                  shadow-[0_25px_70px_rgba(0,0,0,0.5)]
+                "
+              >
+
+                <img
+                  src={justine}
+                  alt="Justine Sumalinog"
+                  className="
+                    w-full
+                    h-full
+                    object-cover
+                    hover:scale-105
+                    transition-transform
+                    duration-700
+                  "
+                />
+
+                {/* Image Overlay */}
+
+                <div
+                  className="
+                    absolute
+                    inset-0
+                    bg-gradient-to-t
+                    from-[#07111f]/70
+                    via-transparent
+                    to-transparent
+                  "
+                />
+
+              </div>
+
+              {/* Floating Status Card */}
+
+              <div
+                className="
+                  absolute
+                  -bottom-6
+                  -left-8
+                  sm:-left-12
+                  px-5
+                  py-4
+                  rounded-2xl
+                  bg-slate-900/95
+                  border
+                  border-slate-700
+                  shadow-2xl
+                  backdrop-blur
+                "
+              >
+
+                <p
+                  className="
+                    text-xs
+                    uppercase
+                    tracking-widest
+                    text-cyan-400
+                    font-semibold
+                  "
+                >
+                  Focus
+                </p>
+
+                <p
+                  className="
+                    mt-1
+                    text-sm
+                    font-bold
+                    text-white
+                  "
+                >
+                  Learn • Build • Create
+                </p>
+
+              </div>
+
+              {/* Decorative Circle */}
+
+              <div
+                className="
+                  absolute
+                  -top-10
+                  -left-10
+                  w-16
+                  h-16
+                  rounded-full
+                  border-[8px]
+                  border-cyan-400/50
+                "
+              />
+
+              {/* Decorative Dot */}
+
+              <div
+                className="
+                  absolute
+                  -bottom-8
+                  -right-8
+                  w-5
+                  h-5
+                  rounded-full
+                  bg-cyan-400
+                  shadow-[0_0_25px_rgba(34,211,238,0.8)]
+                "
+              />
 
             </div>
 
