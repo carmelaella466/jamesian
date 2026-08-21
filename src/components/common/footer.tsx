@@ -1,4 +1,3 @@
-
 export function Footer() {
   return (
     <footer
@@ -10,13 +9,13 @@ export function Footer() {
         w-full
         min-h-16
 
-        bg-[#07111f]/95
+        bg-[#f7f4ef]/95
         backdrop-blur-xl
 
         border-t
-        border-slate-800
+        border-slate-200
 
-        shadow-[0_-5px_30px_rgba(0,0,0,0.25)]
+        shadow-[0_-5px_20px_rgba(0,0,0,0.08)]
 
         px-5
         py-3
@@ -51,27 +50,22 @@ export function Footer() {
             text-xs
             sm:text-sm
             font-medium
-
-            transition-colors
-            duration-300
-
-            hover:text-cyan-400
           "
         >
           © 2026{" "}
 
           <span
             className="
-              text-cyan-400
-              font-semibold
+              text-orange-500
+              font-bold
             "
           >
-            Justine Sumalinog
+            Mark Degamo
           </span>
         </p>
 
 
-        {/* School Information */}
+        {/* Information */}
 
         <p
           className="
@@ -85,8 +79,9 @@ export function Footer() {
 
           <span
             className="
-              text-cyan-400
+              text-orange-500
               mx-2
+              font-bold
             "
           >
             •
@@ -96,8 +91,9 @@ export function Footer() {
 
           <span
             className="
-              text-cyan-400
+              text-orange-500
               mx-2
+              font-bold
             "
           >
             •

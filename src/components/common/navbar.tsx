@@ -1,4 +1,3 @@
-
 import { Link, useLocation } from "react-router-dom"
 
 export function Navbar() {
@@ -19,14 +18,11 @@ export function Navbar() {
         z-50
         w-full
         h-20
-
-        bg-[#07111f]/95
+        bg-[#f7f4ef]/95
         backdrop-blur-xl
-
         border-b
-        border-slate-800
-
-        shadow-[0_4px_30px_rgba(0,0,0,0.25)]
+        border-slate-200
+        shadow-[0_4px_20px_rgba(0,0,0,0.08)]
       "
     >
 
@@ -38,7 +34,6 @@ export function Navbar() {
           px-5
           sm:px-8
           lg:px-12
-
           flex
           items-center
           justify-between
@@ -54,54 +49,45 @@ export function Navbar() {
             flex
             items-center
             gap-3
-
             text-xl
             sm:text-2xl
             font-black
             tracking-wide
-
-            text-white
-
-            transition-all
-            duration-300
+            text-slate-900
           "
         >
 
           <span
             className="
-              relative
               flex
               items-center
               justify-center
-              w-9
-              h-9
-              rounded-xl
-              bg-cyan-400
-              text-slate-950
-              font-black
+              w-10
+              h-10
+              rounded-2xl
+              bg-orange-500
+              text-white
               text-sm
-
-              shadow-[0_0_20px_rgba(34,211,238,0.25)]
-
+              font-black
+              shadow-lg
               group-hover:rotate-6
               group-hover:scale-105
-
               transition-all
               duration-300
             "
           >
-            JS
+            MD
           </span>
 
           <span>
-            Justine
-            <span className="text-cyan-400">.</span>
+            Mark
+            <span className="text-orange-500">.</span>
           </span>
 
         </Link>
 
 
-        {/* Navigation Links */}
+        {/* Navigation */}
 
         <div
           className="
@@ -126,54 +112,30 @@ export function Navbar() {
                   px-3
                   sm:px-4
                   py-2
-
                   text-sm
                   sm:text-base
                   font-semibold
-
-                  rounded-lg
-
+                  rounded-full
                   transition-all
                   duration-300
 
                   ${
                     isActive
                       ? `
-                        text-cyan-400
-                        bg-cyan-400/10
+                        text-white
+                        bg-orange-500
+                        shadow-md
                       `
                       : `
-                        text-slate-400
-                        hover:text-cyan-400
-                        hover:bg-cyan-400/5
+                        text-slate-600
+                        hover:text-orange-500
+                        hover:bg-orange-100
                       `
                   }
                 `}
               >
 
                 {link.name}
-
-                {/* Active Indicator */}
-
-                {isActive && (
-                  <span
-                    className="
-                      absolute
-                      left-1/2
-                      -bottom-1
-                      -translate-x-1/2
-
-                      w-1.5
-                      h-1.5
-
-                      rounded-full
-
-                      bg-cyan-400
-
-                      shadow-[0_0_10px_rgba(34,211,238,0.8)]
-                    "
-                  />
-                )}
 
               </Link>
 

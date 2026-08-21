@@ -1,4 +1,3 @@
-
 export function AboutSection() {
 
   const skills = [
@@ -16,9 +15,9 @@ export function AboutSection() {
         relative
         min-h-[calc(100vh-80px)]
         overflow-hidden
-        bg-[#07111f]
+        bg-[#f7f4ef]
         px-5
-        py-16
+        py-14
         pb-24
         sm:px-8
         lg:px-16
@@ -26,7 +25,7 @@ export function AboutSection() {
       "
     >
 
-      {/* Background Effects */}
+      {/* Background Decorations */}
 
       <div
         className="
@@ -36,7 +35,7 @@ export function AboutSection() {
           w-[500px]
           h-[500px]
           rounded-full
-          bg-cyan-400/10
+          bg-orange-200/40
           blur-3xl
         "
       />
@@ -49,10 +48,11 @@ export function AboutSection() {
           w-[500px]
           h-[500px]
           rounded-full
-          bg-blue-600/10
+          bg-amber-200/40
           blur-3xl
         "
       />
+
 
       {/* Main Container */}
 
@@ -69,104 +69,82 @@ export function AboutSection() {
 
         <div
           className="
-            flex
-            flex-col
-            sm:flex-row
-            sm:items-end
-            sm:justify-between
-            gap-6
             mb-12
+            text-center
           "
         >
 
-          <div>
-
-            <p
-              className="
-                text-sm
-                uppercase
-                tracking-[0.3em]
-                font-semibold
-                text-cyan-400
-              "
-            >
-              Get to know me
-            </p>
-
-            <h1
-              className="
-                mt-3
-                text-5xl
-                sm:text-6xl
-                lg:text-7xl
-                font-black
-                leading-none
-                text-white
-              "
-            >
-              About
-
-              <span className="text-cyan-400">
-                {" "}Me
-              </span>
-            </h1>
-
-          </div>
-
-          <div
+          <p
             className="
-              hidden
-              sm:block
-              w-40
-              h-1
-              rounded-full
-              bg-gradient-to-r
-              from-cyan-400
-              to-blue-600
-              mb-3
+              text-sm
+              uppercase
+              tracking-[0.3em]
+              font-bold
+              text-orange-500
             "
-          />
+          >
+            Get to Know Me
+          </p>
+
+          <h1
+            className="
+              mt-3
+              text-5xl
+              sm:text-6xl
+              lg:text-7xl
+              font-black
+              text-slate-900
+            "
+          >
+            About
+            <span className="text-orange-500"> Me</span>
+          </h1>
+
+          <p
+            className="
+              mt-5
+              max-w-2xl
+              mx-auto
+              text-slate-600
+              leading-7
+            "
+          >
+            A little introduction about who I am,
+            what I do, and what I want to achieve.
+          </p>
 
         </div>
 
 
-        {/* Introduction Cards */}
+        {/* Introduction */}
 
         <div
           className="
             grid
             grid-cols-1
-            lg:grid-cols-[1.5fr_0.8fr]
-            gap-6
+            lg:grid-cols-[1.3fr_0.7fr]
+            gap-7
           "
         >
 
-          {/* Introduction */}
+          {/* Who I Am */}
 
           <div
             className="
               rounded-[2rem]
-              bg-slate-900
+              bg-white
               border
-              border-slate-800
+              border-slate-200
               p-7
-              sm:p-9
-              shadow-[0_20px_50px_rgba(0,0,0,0.25)]
+              sm:p-10
+              shadow-[0_20px_50px_rgba(0,0,0,0.07)]
               hover:-translate-y-1
-              hover:border-cyan-400/30
               transition-all
               duration-300
             "
           >
 
-            <div
-              className="
-                flex
-                items-center
-                gap-4
-                mb-7
-              "
-            >
+            <div className="flex items-center gap-4 mb-7">
 
               <div
                 className="
@@ -176,11 +154,10 @@ export function AboutSection() {
                   items-center
                   justify-center
                   rounded-2xl
-                  bg-cyan-400/10
-                  border
-                  border-cyan-400/20
-                  text-cyan-400
-                  font-bold
+                  bg-orange-500
+                  text-white
+                  font-black
+                  shadow-md
                 "
               >
                 01
@@ -193,8 +170,8 @@ export function AboutSection() {
                     text-xs
                     uppercase
                     tracking-widest
-                    text-cyan-400
-                    font-semibold
+                    text-orange-500
+                    font-bold
                   "
                 >
                   Introduction
@@ -204,8 +181,8 @@ export function AboutSection() {
                   className="
                     text-2xl
                     sm:text-3xl
-                    font-bold
-                    text-white
+                    font-black
+                    text-slate-900
                   "
                 >
                   Who I Am
@@ -221,24 +198,24 @@ export function AboutSection() {
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-300
+                text-slate-700
               "
             >
               Hello! My name is{" "}
 
-              <b className="text-cyan-400">
-                Justine Sumalinog
+              <b className="text-orange-500">
+                Mark Degamo
               </b>
 
               . I am a{" "}
 
-              <b className="text-white">
+              <b className="text-slate-900">
                 BSIT student
               </b>
 
               {" "}at{" "}
 
-              <b className="text-cyan-400">
+              <b className="text-orange-500">
                 Cordova Public College
               </b>.
             </p>
@@ -250,66 +227,48 @@ export function AboutSection() {
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-400
+                text-slate-500
               "
             >
-              I am passionate about technology and web
-              development. I enjoy creating websites,
-              experimenting with new ideas, and improving
-              my skills through projects and continuous
-              learning.
+              I am interested in technology and web development.
+              I enjoy creating websites, learning new tools,
+              experimenting with ideas, and improving my skills
+              through different projects.
             </p>
 
           </div>
 
 
-          {/* Focus Card */}
+          {/* My Focus */}
 
           <div
             className="
               relative
               overflow-hidden
               rounded-[2rem]
-              bg-gradient-to-br
-              from-cyan-500
-              to-blue-600
+              bg-slate-900
               p-7
-              sm:p-9
+              sm:p-10
               text-white
-              shadow-[0_20px_50px_rgba(34,211,238,0.12)]
-              hover:-translate-y-1
-              transition-all
-              duration-300
+              shadow-[0_20px_50px_rgba(0,0,0,0.12)]
             "
           >
 
             <div
               className="
                 absolute
-                -right-16
-                -top-16
-                w-40
-                h-40
+                -right-20
+                -top-20
+                w-48
+                h-48
                 rounded-full
-                bg-white/10
+                bg-orange-500/20
               "
             />
 
-            <div
-              className="
-                relative
-                z-10
-              "
-            >
+            <div className="relative z-10">
 
-              <div
-                className="
-                  flex
-                  items-center
-                  gap-4
-                  mb-7
-                "
-              >
+              <div className="flex items-center gap-4 mb-7">
 
                 <div
                   className="
@@ -319,10 +278,9 @@ export function AboutSection() {
                     items-center
                     justify-center
                     rounded-2xl
-                    bg-white/10
-                    border
-                    border-white/20
-                    font-bold
+                    bg-orange-500
+                    text-white
+                    font-black
                   "
                 >
                   02
@@ -335,18 +293,18 @@ export function AboutSection() {
                       text-xs
                       uppercase
                       tracking-widest
-                      text-cyan-100
-                      font-semibold
+                      text-orange-400
+                      font-bold
                     "
                   >
-                    Focus
+                    My Focus
                   </p>
 
                   <h2
                     className="
                       text-2xl
                       sm:text-3xl
-                      font-bold
+                      font-black
                     "
                   >
                     What I Do
@@ -362,14 +320,33 @@ export function AboutSection() {
                   text-base
                   sm:text-lg
                   leading-8
-                  text-cyan-50
+                  text-slate-300
                 "
               >
-                I focus on front-end web development,
-                responsive layouts, and user-friendly
+                I focus on front-end development,
+                responsive layouts, and simple user
                 interfaces. I enjoy turning ideas into
                 clean and functional websites.
               </p>
+
+
+              <div
+                className="
+                  mt-8
+                  inline-flex
+                  px-4
+                  py-2
+                  rounded-full
+                  bg-orange-500/10
+                  border
+                  border-orange-500/20
+                  text-orange-400
+                  text-sm
+                  font-bold
+                "
+              >
+                Learn • Build • Improve
+              </div>
 
             </div>
 
@@ -398,8 +375,8 @@ export function AboutSection() {
                   sm:text-sm
                   uppercase
                   tracking-[0.2em]
-                  text-cyan-400
-                  font-semibold
+                  text-orange-500
+                  font-bold
                 "
               >
                 Technologies
@@ -410,8 +387,8 @@ export function AboutSection() {
                   mt-1
                   text-3xl
                   sm:text-4xl
-                  font-bold
-                  text-white
+                  font-black
+                  text-slate-900
                 "
               >
                 My Skills
@@ -424,7 +401,7 @@ export function AboutSection() {
                 flex-1
                 h-px
                 bg-gradient-to-r
-                from-cyan-400/40
+                from-orange-400/50
                 to-transparent
               "
             />
@@ -453,20 +430,20 @@ export function AboutSection() {
                   items-center
                   justify-center
                   rounded-2xl
-                  bg-slate-900
+                  bg-white
                   border
-                  border-slate-800
+                  border-slate-200
                   px-4
                   py-3
                   text-center
                   font-semibold
-                  text-slate-300
+                  text-slate-700
                   shadow-sm
-                  hover:bg-cyan-400
-                  hover:text-slate-950
-                  hover:border-cyan-400
+                  hover:bg-orange-500
+                  hover:text-white
+                  hover:border-orange-500
                   hover:-translate-y-1
-                  hover:shadow-[0_15px_30px_rgba(34,211,238,0.15)]
+                  hover:shadow-lg
                   transition-all
                   duration-300
                 "
@@ -481,7 +458,7 @@ export function AboutSection() {
         </div>
 
 
-        {/* Goal Section */}
+        {/* Goal */}
 
         <div
           className="
@@ -489,12 +466,10 @@ export function AboutSection() {
             mt-14
             overflow-hidden
             rounded-[2rem]
-            bg-slate-900
-            border
-            border-slate-800
+            bg-orange-500
             p-7
             sm:p-10
-            shadow-[0_20px_50px_rgba(0,0,0,0.25)]
+            shadow-[0_20px_50px_rgba(249,115,22,0.18)]
           "
         >
 
@@ -506,8 +481,7 @@ export function AboutSection() {
               w-56
               h-56
               rounded-full
-              bg-cyan-400/10
-              blur-3xl
+              bg-white/10
             "
           />
 
@@ -519,17 +493,11 @@ export function AboutSection() {
               w-40
               h-40
               rounded-full
-              bg-blue-600/10
-              blur-3xl
+              bg-slate-900/10
             "
           />
 
-          <div
-            className="
-              relative
-              z-10
-            "
-          >
+          <div className="relative z-10">
 
             <p
               className="
@@ -537,8 +505,8 @@ export function AboutSection() {
                 sm:text-sm
                 uppercase
                 tracking-[0.2em]
-                text-cyan-400
-                font-semibold
+                text-orange-100
+                font-bold
               "
             >
               Looking Ahead
@@ -549,7 +517,7 @@ export function AboutSection() {
                 mt-2
                 text-3xl
                 sm:text-4xl
-                font-bold
+                font-black
                 text-white
               "
             >
@@ -563,15 +531,14 @@ export function AboutSection() {
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-400
+                text-orange-50
               "
             >
               My goal is to become a skilled web developer
-              who can create modern, responsive, and
-              accessible digital experiences. I want to
-              continue learning new technologies, improve
-              my problem-solving abilities, and build
-              projects that are both useful and meaningful.
+              who can create modern, responsive, and useful
+              digital experiences. I want to keep learning,
+              improve my problem-solving skills, and build
+              projects that can help people.
             </p>
 
           </div>

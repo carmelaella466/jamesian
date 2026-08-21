@@ -1,4 +1,3 @@
-
 import { SubmitButton } from "@/assets/submitbutton"
 
 export function ContactSection() {
@@ -7,17 +6,17 @@ export function ContactSection() {
     w-full
     px-5
     py-3.5
-    rounded-xl
+    rounded-2xl
     border
-    border-slate-700
-    bg-slate-800/70
-    text-white
-    placeholder:text-slate-500
+    border-slate-200
+    bg-white
+    text-slate-800
+    placeholder:text-slate-400
     outline-none
-    focus:border-cyan-400
+    shadow-sm
+    focus:border-orange-400
     focus:ring-2
-    focus:ring-cyan-400/10
-    focus:bg-slate-800
+    focus:ring-orange-400/20
     transition-all
     duration-300
   `
@@ -28,9 +27,9 @@ export function ContactSection() {
         relative
         min-h-[calc(100vh-80px)]
         overflow-hidden
-        bg-[#07111f]
+        bg-[#f7f4ef]
         px-5
-        py-16
+        py-14
         pb-24
         sm:px-8
         lg:px-16
@@ -38,17 +37,17 @@ export function ContactSection() {
       "
     >
 
-      {/* Background Effects */}
+      {/* Background Decorations */}
 
       <div
         className="
           absolute
-          -top-48
-          -right-48
-          w-[550px]
-          h-[550px]
+          -top-40
+          -right-40
+          w-[450px]
+          h-[450px]
           rounded-full
-          bg-cyan-400/10
+          bg-orange-200/40
           blur-3xl
         "
       />
@@ -56,15 +55,16 @@ export function ContactSection() {
       <div
         className="
           absolute
-          -bottom-48
-          -left-48
-          w-[550px]
-          h-[550px]
+          -bottom-40
+          -left-40
+          w-[450px]
+          h-[450px]
           rounded-full
-          bg-blue-600/10
+          bg-amber-200/40
           blur-3xl
         "
       />
+
 
       {/* Main Container */}
 
@@ -91,11 +91,11 @@ export function ContactSection() {
               text-sm
               uppercase
               tracking-[0.3em]
-              font-semibold
-              text-cyan-400
+              font-bold
+              text-orange-500
             "
           >
-            Get In Touch
+            Contact Me
           </p>
 
           <h1
@@ -105,11 +105,11 @@ export function ContactSection() {
               sm:text-5xl
               lg:text-6xl
               font-black
-              text-white
+              text-slate-900
             "
           >
-            Let's Work
-            <span className="text-cyan-400"> Together.</span>
+            Let's Start a
+            <span className="text-orange-500"> Conversation.</span>
           </h1>
 
           <p
@@ -117,49 +117,42 @@ export function ContactSection() {
               mt-5
               max-w-[650px]
               mx-auto
-              text-slate-400
+              text-slate-600
               leading-7
             "
           >
-            Have a project idea, question, or opportunity?
-            I'd love to hear from you. Send me a message
-            and let's create something meaningful together.
+            Have a question, project idea, or opportunity?
+            Send me a message and I will be happy to hear from you.
           </p>
 
         </div>
 
 
-        {/* Contact Card */}
+        {/* Contact Layout */}
 
         <div
           className="
             grid
             grid-cols-1
-            lg:grid-cols-[38%_62%]
-            overflow-hidden
-            rounded-[2rem]
-            border
-            border-slate-800
-            bg-slate-900/80
-            shadow-[0_25px_80px_rgba(0,0,0,0.35)]
+            lg:grid-cols-[45%_55%]
+            gap-8
+            items-stretch
           "
         >
 
-          {/* LEFT SIDE */}
+          {/* LEFT INFORMATION */}
 
           <div
             className="
               relative
+              overflow-hidden
+              rounded-[2rem]
+              bg-slate-900
               px-7
-              py-12
+              py-10
               sm:px-10
               lg:px-12
-              lg:py-14
-              bg-gradient-to-br
-              from-cyan-500
-              to-blue-600
-              text-white
-              overflow-hidden
+              shadow-[0_20px_60px_rgba(0,0,0,0.12)]
             "
           >
 
@@ -173,7 +166,8 @@ export function ContactSection() {
                 w-52
                 h-52
                 rounded-full
-                bg-white/10
+                bg-orange-500
+                opacity-20
               "
             />
 
@@ -185,9 +179,11 @@ export function ContactSection() {
                 w-64
                 h-64
                 rounded-full
-                bg-slate-950/10
+                bg-orange-400
+                opacity-10
               "
             />
+
 
             <div className="relative z-10">
 
@@ -197,10 +193,10 @@ export function ContactSection() {
                   uppercase
                   tracking-[0.25em]
                   font-bold
-                  text-cyan-100
+                  text-orange-400
                 "
               >
-                Contact Information
+                Get In Touch
               </p>
 
               <h2
@@ -210,11 +206,12 @@ export function ContactSection() {
                   sm:text-5xl
                   font-black
                   leading-tight
+                  text-white
                 "
               >
-                Say
-                <span className="block text-slate-950">
-                  Hello!
+                Let's
+                <span className="block text-orange-400">
+                  Connect.
                 </span>
               </h2>
 
@@ -224,145 +221,137 @@ export function ContactSection() {
                   text-sm
                   sm:text-base
                   leading-7
-                  text-cyan-50
+                  text-slate-400
                 "
               >
-                I'm Justine Sumalinog, a BSIT student
-                passionate about web development,
-                technology, and creating useful digital
-                experiences.
+                I'm Mark Degamo, a BSIT student interested
+                in web development and modern technology.
+                I enjoy learning new skills and building
+                useful digital projects.
               </p>
 
 
-              {/* Information */}
+              {/* Information Cards */}
 
               <div className="mt-10 space-y-4">
 
-                {/* Name */}
-
                 <div
                   className="
-                    rounded-xl
-                    bg-white/10
+                    rounded-2xl
+                    bg-white/5
                     border
-                    border-white/20
-                    p-4
-                    backdrop-blur-sm
+                    border-white/10
+                    p-5
+                    hover:bg-white/10
+                    transition-all
+                    duration-300
                   "
                 >
-
                   <p
                     className="
                       text-[10px]
                       uppercase
                       tracking-[0.2em]
-                      text-cyan-100
+                      text-orange-400
                       font-bold
                     "
                   >
                     Name
                   </p>
 
-                  <p className="mt-1 font-bold">
-                    Justine Sumalinog
+                  <p className="mt-2 text-white font-bold">
+                    Mark Degamo
                   </p>
-
                 </div>
 
 
-                {/* Course */}
-
                 <div
                   className="
-                    rounded-xl
-                    bg-white/10
+                    rounded-2xl
+                    bg-white/5
                     border
-                    border-white/20
-                    p-4
-                    backdrop-blur-sm
+                    border-white/10
+                    p-5
+                    hover:bg-white/10
+                    transition-all
+                    duration-300
                   "
                 >
-
                   <p
                     className="
                       text-[10px]
                       uppercase
                       tracking-[0.2em]
-                      text-cyan-100
+                      text-orange-400
                       font-bold
                     "
                   >
                     Course
                   </p>
 
-                  <p className="mt-1 font-bold">
+                  <p className="mt-2 text-white font-bold">
                     BSIT
                   </p>
-
                 </div>
 
 
-                {/* School */}
-
                 <div
                   className="
-                    rounded-xl
-                    bg-white/10
+                    rounded-2xl
+                    bg-white/5
                     border
-                    border-white/20
-                    p-4
-                    backdrop-blur-sm
+                    border-white/10
+                    p-5
+                    hover:bg-white/10
+                    transition-all
+                    duration-300
                   "
                 >
-
                   <p
                     className="
                       text-[10px]
                       uppercase
                       tracking-[0.2em]
-                      text-cyan-100
+                      text-orange-400
                       font-bold
                     "
                   >
                     School
                   </p>
 
-                  <p className="mt-1 font-bold">
+                  <p className="mt-2 text-white font-bold">
                     Cordova Public College
                   </p>
-
                 </div>
 
 
-                {/* Field */}
-
                 <div
                   className="
-                    rounded-xl
-                    bg-white/10
+                    rounded-2xl
+                    bg-white/5
                     border
-                    border-white/20
-                    p-4
-                    backdrop-blur-sm
+                    border-white/10
+                    p-5
+                    hover:bg-white/10
+                    transition-all
+                    duration-300
                   "
                 >
-
                   <p
                     className="
                       text-[10px]
                       uppercase
                       tracking-[0.2em]
-                      text-cyan-100
+                      text-orange-400
                       font-bold
                     "
                   >
-                    Specialization
+                    Focus
                   </p>
 
-                  <p className="mt-1 font-bold">
+                  <p className="mt-2 text-white font-bold">
                     Web Development
                   </p>
-
                 </div>
 
               </div>
@@ -372,16 +361,19 @@ export function ContactSection() {
           </div>
 
 
-          {/* RIGHT SIDE FORM */}
+          {/* RIGHT FORM */}
 
           <div
             className="
+              rounded-[2rem]
+              bg-white
+              border
+              border-slate-200
               px-7
-              py-12
+              py-10
               sm:px-10
-              lg:px-14
-              lg:py-14
-              bg-slate-900
+              lg:px-12
+              shadow-[0_20px_60px_rgba(0,0,0,0.08)]
             "
           >
 
@@ -391,11 +383,11 @@ export function ContactSection() {
                 className="
                   text-2xl
                   sm:text-3xl
-                  font-bold
-                  text-white
+                  font-black
+                  text-slate-900
                 "
               >
-                Send Me a Message
+                Send a Message
               </p>
 
               <p
@@ -406,8 +398,8 @@ export function ContactSection() {
                   text-slate-500
                 "
               >
-                Complete the form and I'll get back to
-                you as soon as possible.
+                Fill out the form below and I'll get back
+                to you as soon as possible.
               </p>
 
             </div>
@@ -424,7 +416,7 @@ export function ContactSection() {
               "
             >
 
-              {/* Names */}
+              {/* Name */}
 
               <div
                 className="
@@ -442,8 +434,8 @@ export function ContactSection() {
                       block
                       mb-2
                       text-sm
-                      font-semibold
-                      text-slate-300
+                      font-bold
+                      text-slate-700
                     "
                   >
                     First Name
@@ -465,8 +457,8 @@ export function ContactSection() {
                       block
                       mb-2
                       text-sm
-                      font-semibold
-                      text-slate-300
+                      font-bold
+                      text-slate-700
                     "
                   >
                     Last Name
@@ -492,8 +484,8 @@ export function ContactSection() {
                     block
                     mb-2
                     text-sm
-                    font-semibold
-                    text-slate-300
+                    font-bold
+                    text-slate-700
                   "
                 >
                   Email Address
@@ -517,8 +509,8 @@ export function ContactSection() {
                     block
                     mb-2
                     text-sm
-                    font-semibold
-                    text-slate-300
+                    font-bold
+                    text-slate-700
                   "
                 >
                   Subject
@@ -542,8 +534,8 @@ export function ContactSection() {
                     block
                     mb-2
                     text-sm
-                    font-semibold
-                    text-slate-300
+                    font-bold
+                    text-slate-700
                   "
                 >
                   Message
@@ -558,15 +550,9 @@ export function ContactSection() {
               </div>
 
 
-              {/* Submit */}
+              {/* Submit Button */}
 
-              <div
-                className="
-                  flex
-                  justify-start
-                  pt-2
-                "
-              >
+              <div className="pt-2">
 
                 <SubmitButton
                   buttontext="Send Message"
@@ -585,4 +571,3 @@ export function ContactSection() {
     </section>
   )
 }
-

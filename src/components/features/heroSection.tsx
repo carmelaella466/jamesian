@@ -1,5 +1,4 @@
-
-import justine from "@/components/images/justine.jfif"
+import mark from "@/components/images/mark.jpeg"
 import instagram from "@/components/images/instagram.svg"
 import facebook from "@/components/images/facebook.webp"
 import tiktok from "@/components/images/tiktok.png"
@@ -11,21 +10,23 @@ export function HomeSectiom() {
     flex
     items-center
     justify-center
-    w-11
-    h-11
-    rounded-xl
-    bg-slate-800
+    w-10
+    h-10
+    rounded-full
+    bg-white
     border
-    border-slate-700
-    shadow-lg
-    hover:bg-cyan-500
-    hover:border-cyan-400
+    border-slate-200
+    text-slate-700
+    shadow-md
+    hover:bg-orange-500
+    hover:text-white
+    hover:border-orange-500
     hover:-translate-y-1
     transition-all
     duration-300
   `
 
-  const buttonAbt = () => {
+  const buttonAbout = () => {
     window.location.href = "/about"
   }
 
@@ -35,26 +36,26 @@ export function HomeSectiom() {
         relative
         min-h-[calc(100vh-80px)]
         overflow-hidden
-        bg-[#07111f]
+        bg-[#f7f4ef]
         px-5
-        py-16
+        py-12
         sm:px-8
         lg:px-16
         xl:px-24
       "
     >
 
-      {/* Background Effects */}
+      {/* Decorative Background */}
 
       <div
         className="
           absolute
-          -top-40
-          -right-40
-          w-[500px]
-          h-[500px]
+          -top-32
+          -left-32
+          w-[420px]
+          h-[420px]
           rounded-full
-          bg-cyan-500/10
+          bg-orange-200/50
           blur-3xl
         "
       />
@@ -63,26 +64,11 @@ export function HomeSectiom() {
         className="
           absolute
           -bottom-40
-          -left-40
+          -right-32
           w-[500px]
           h-[500px]
           rounded-full
-          bg-blue-600/10
-          blur-3xl
-        "
-      />
-
-      <div
-        className="
-          absolute
-          top-1/2
-          left-1/2
-          w-[300px]
-          h-[300px]
-          -translate-x-1/2
-          -translate-y-1/2
-          rounded-full
-          bg-cyan-400/5
+          bg-amber-200/40
           blur-3xl
         "
       />
@@ -106,40 +92,168 @@ export function HomeSectiom() {
             w-full
             grid
             grid-cols-1
-            lg:grid-cols-[55%_45%]
-            gap-16
-            lg:gap-10
+            lg:grid-cols-[42%_58%]
+            gap-12
+            lg:gap-16
             items-center
           "
         >
 
-          {/* CONTENT */}
+          {/* IMAGE SIDE */}
+
+          <div
+            className="
+              order-1
+              flex
+              justify-center
+              lg:justify-start
+            "
+          >
+
+            <div
+              className="
+                relative
+                w-[260px]
+                h-[330px]
+                sm:w-[320px]
+                sm:h-[400px]
+                lg:w-[350px]
+                lg:h-[440px]
+              "
+            >
+
+              {/* Decorative Frame */}
+
+              <div
+                className="
+                  absolute
+                  top-5
+                  left-5
+                  w-full
+                  h-full
+                  rounded-[2.5rem]
+                  border-2
+                  border-orange-400
+                "
+              />
+
+              {/* Image */}
+
+              <div
+                className="
+                  relative
+                  w-full
+                  h-full
+                  rounded-[2.5rem]
+                  overflow-hidden
+                  bg-slate-200
+                  border-8
+                  border-white
+                  shadow-[0_25px_60px_rgba(0,0,0,0.15)]
+                "
+              >
+
+                <img
+                  src={mark}
+                  alt="Mark Degamo"
+                  className="
+                    w-full
+                    h-full
+                    object-cover
+                    hover:scale-105
+                    transition-transform
+                    duration-700
+                  "
+                />
+
+              </div>
+
+              {/* Floating Card */}
+
+              <div
+                className="
+                  absolute
+                  -bottom-6
+                  -right-8
+                  px-5
+                  py-4
+                  rounded-2xl
+                  bg-white
+                  border
+                  border-slate-200
+                  shadow-xl
+                "
+              >
+
+                <p
+                  className="
+                    text-xs
+                    uppercase
+                    tracking-widest
+                    text-orange-500
+                    font-bold
+                  "
+                >
+                  Currently
+                </p>
+
+                <p
+                  className="
+                    mt-1
+                    text-sm
+                    font-bold
+                    text-slate-800
+                  "
+                >
+                  Learning & Building
+                </p>
+
+              </div>
+
+              {/* Small Circle */}
+
+              <div
+                className="
+                  absolute
+                  -top-8
+                  -right-8
+                  w-16
+                  h-16
+                  rounded-full
+                  bg-orange-500
+                  shadow-lg
+                "
+              />
+
+            </div>
+
+          </div>
+
+
+          {/* CONTENT SIDE */}
 
           <div
             className="
               order-2
-              lg:order-1
               text-center
               lg:text-left
             "
           >
 
-            {/* Small Label */}
+            {/* Label */}
 
             <div
               className="
                 inline-flex
                 items-center
-                gap-3
+                gap-2
                 px-4
                 py-2
                 rounded-full
-                bg-cyan-400/10
-                border
-                border-cyan-400/20
-                text-cyan-400
+                bg-orange-100
+                text-orange-600
                 text-sm
-                font-semibold
+                font-bold
               "
             >
 
@@ -148,14 +262,14 @@ export function HomeSectiom() {
                   w-2
                   h-2
                   rounded-full
-                  bg-cyan-400
-                  shadow-[0_0_12px_rgba(34,211,238,0.8)]
+                  bg-orange-500
                 "
               />
 
-              Available for Opportunities
+              Welcome to My Portfolio
 
             </div>
+
 
             {/* Heading */}
 
@@ -168,23 +282,24 @@ export function HomeSectiom() {
                 font-black
                 leading-[0.95]
                 tracking-tight
-                text-white
+                text-slate-900
               "
             >
 
-              Hello, I'm
+              Hi, I'm
 
               <span
                 className="
                   block
                   mt-3
-                  text-cyan-400
+                  text-orange-500
                 "
               >
-                Justine Sumalinog
+                Mark Degamo
               </span>
 
             </h1>
+
 
             {/* Subtitle */}
 
@@ -193,40 +308,42 @@ export function HomeSectiom() {
                 mt-6
                 text-xl
                 sm:text-2xl
-                font-semibold
-                text-slate-300
+                font-bold
+                text-slate-700
               "
             >
-              BSIT Student & Aspiring Web Developer
+              BSIT Student & Future Web Developer
             </h2>
+
 
             {/* Description */}
 
             <p
               className="
                 mt-6
-                max-w-[620px]
+                max-w-[650px]
                 mx-auto
                 lg:mx-0
                 text-base
                 sm:text-lg
                 leading-8
-                text-slate-400
+                text-slate-600
               "
             >
-              I enjoy building modern and responsive websites,
-              exploring new technologies, and transforming ideas
-              into simple and meaningful digital experiences.
+              I am passionate about technology, web development,
+              and creating useful digital experiences. I enjoy
+              learning new skills, building projects, and turning
+              simple ideas into functional websites.
             </p>
 
-            {/* Information */}
+
+            {/* Skills */}
 
             <div
               className="
-                mt-6
+                mt-7
                 flex
                 flex-wrap
-                items-center
                 justify-center
                 lg:justify-start
                 gap-3
@@ -237,33 +354,52 @@ export function HomeSectiom() {
                 className="
                   px-4
                   py-2
-                  rounded-lg
-                  bg-cyan-400
-                  text-slate-950
+                  rounded-full
+                  bg-slate-900
+                  text-white
                   text-sm
-                  font-bold
+                  font-semibold
                 "
               >
                 BSIT Student
               </span>
 
-              <span className="text-slate-600">
-                /
+              <span
+                className="
+                  px-4
+                  py-2
+                  rounded-full
+                  bg-white
+                  border
+                  border-slate-300
+                  text-slate-700
+                  text-sm
+                  font-semibold
+                "
+              >
+                Web Development
               </span>
 
               <span
                 className="
+                  px-4
+                  py-2
+                  rounded-full
+                  bg-white
+                  border
+                  border-slate-300
+                  text-slate-700
                   text-sm
-                  font-medium
-                  text-slate-400
+                  font-semibold
                 "
               >
-                Front-End Development
+                UI Design
               </span>
 
             </div>
 
-            {/* Buttons & Social Links */}
+
+            {/* Buttons + Socials */}
 
             <div
               className="
@@ -272,43 +408,35 @@ export function HomeSectiom() {
                 flex-col
                 sm:flex-row
                 items-center
-                justify-center
-                lg:justify-start
-                gap-6
+                lg:items-start
+                gap-5
               "
             >
 
               <Button
-                onClick={buttonAbt}
+                onClick={buttonAbout}
                 color="
                   px-7
                   py-3
-                  rounded-xl
-                  bg-cyan-400
-                  text-slate-950
+                  rounded-full
+                  bg-orange-500
+                  text-white
                   font-bold
-                  shadow-[0_10px_30px_rgba(34,211,238,0.2)]
-                  hover:bg-cyan-300
+                  shadow-lg
+                  hover:bg-orange-600
                   hover:-translate-y-1
-                  hover:shadow-[0_15px_35px_rgba(34,211,238,0.3)]
                   transition-all
                   duration-300
                 "
-                buttontext="Explore My Work"
+                buttontext="View My Profile"
               />
 
-              <div
-                className="
-                  flex
-                  gap-3
-                "
-              >
+              <div className="flex gap-3">
 
                 <a
-                  href="https://www.instagram.com/justinekensumalinog?igsh=MWQzMm42b2c4Yjg5MA=="
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="https://www.instagram.com/supremo_dp/?hl=en"
                   className={socialStyle}
+                  aria-label="Instagram"
                 >
                   <img
                     src={instagram}
@@ -318,10 +446,9 @@ export function HomeSectiom() {
                 </a>
 
                 <a
-                  href="https://www.facebook.com/profile.php?id=61591651192341"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="https://www.facebook.com/mark.a.degamo"
                   className={socialStyle}
+                  aria-label="Facebook"
                 >
                   <img
                     src={facebook}
@@ -331,10 +458,9 @@ export function HomeSectiom() {
                 </a>
 
                 <a
-                  href="https://www.tiktok.com/@justinebieber.94?_r=1&_t=ZS-990H0pgdYnP"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="https://www.tiktok.com/@bahugnwng?_r=1&_t=ZS-992ZHDWpAUD"
                   className={socialStyle}
+                  aria-label="TikTok"
                 >
                   <img
                     src={tiktok}
@@ -347,6 +473,7 @@ export function HomeSectiom() {
 
             </div>
 
+
             {/* Bottom Information */}
 
             <div
@@ -354,7 +481,7 @@ export function HomeSectiom() {
                 mt-10
                 pt-6
                 border-t
-                border-slate-800
+                border-slate-300
                 flex
                 flex-wrap
                 justify-center
@@ -371,183 +498,8 @@ export function HomeSectiom() {
               </span>
 
               <span>
-                Building Digital Experiences
+                Creating • Learning • Growing
               </span>
-
-            </div>
-
-          </div>
-
-
-          {/* IMAGE */}
-
-          <div
-            className="
-              order-1
-              lg:order-2
-              flex
-              justify-center
-              lg:justify-end
-            "
-          >
-
-            <div
-              className="
-                relative
-                w-[270px]
-                h-[340px]
-                sm:w-[330px]
-                sm:h-[420px]
-                lg:w-[350px]
-                lg:h-[440px]
-              "
-            >
-
-              {/* Glow */}
-
-              <div
-                className="
-                  absolute
-                  inset-0
-                  rounded-[2rem]
-                  bg-cyan-400/20
-                  blur-2xl
-                  scale-105
-                "
-              />
-
-              {/* Outer Frame */}
-
-              <div
-                className="
-                  absolute
-                  -top-4
-                  -right-4
-                  w-full
-                  h-full
-                  rounded-[2rem]
-                  border-2
-                  border-cyan-400/40
-                "
-              />
-
-              {/* Image */}
-
-              <div
-                className="
-                  relative
-                  w-full
-                  h-full
-                  rounded-[2rem]
-                  overflow-hidden
-                  border
-                  border-slate-700
-                  bg-slate-900
-                  shadow-[0_25px_70px_rgba(0,0,0,0.5)]
-                "
-              >
-
-                <img
-                  src={justine}
-                  alt="Justine Sumalinog"
-                  className="
-                    w-full
-                    h-full
-                    object-cover
-                    hover:scale-105
-                    transition-transform
-                    duration-700
-                  "
-                />
-
-                {/* Image Overlay */}
-
-                <div
-                  className="
-                    absolute
-                    inset-0
-                    bg-gradient-to-t
-                    from-[#07111f]/70
-                    via-transparent
-                    to-transparent
-                  "
-                />
-
-              </div>
-
-              {/* Floating Status Card */}
-
-              <div
-                className="
-                  absolute
-                  -bottom-6
-                  -left-8
-                  sm:-left-12
-                  px-5
-                  py-4
-                  rounded-2xl
-                  bg-slate-900/95
-                  border
-                  border-slate-700
-                  shadow-2xl
-                  backdrop-blur
-                "
-              >
-
-                <p
-                  className="
-                    text-xs
-                    uppercase
-                    tracking-widest
-                    text-cyan-400
-                    font-semibold
-                  "
-                >
-                  Focus
-                </p>
-
-                <p
-                  className="
-                    mt-1
-                    text-sm
-                    font-bold
-                    text-white
-                  "
-                >
-                  Learn • Build • Create
-                </p>
-
-              </div>
-
-              {/* Decorative Circle */}
-
-              <div
-                className="
-                  absolute
-                  -top-10
-                  -left-10
-                  w-16
-                  h-16
-                  rounded-full
-                  border-[8px]
-                  border-cyan-400/50
-                "
-              />
-
-              {/* Decorative Dot */}
-
-              <div
-                className="
-                  absolute
-                  -bottom-8
-                  -right-8
-                  w-5
-                  h-5
-                  rounded-full
-                  bg-cyan-400
-                  shadow-[0_0_25px_rgba(34,211,238,0.8)]
-                "
-              />
 
             </div>
 
@@ -560,3 +512,4 @@ export function HomeSectiom() {
     </section>
   )
 }
+
