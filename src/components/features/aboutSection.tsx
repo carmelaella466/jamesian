@@ -12,10 +12,14 @@ export function AboutSection() {
   return (
     <section
       className="
+      appears
         relative
         min-h-[calc(100vh-80px)]
         overflow-hidden
-        bg-[#f7f4ef]
+        bg-gradient-to-br
+        from-sky-50
+        via-white
+        to-sky-100
         px-5
         py-14
         pb-24
@@ -25,8 +29,6 @@ export function AboutSection() {
       "
     >
 
-      {/* Background Decorations */}
-
       <div
         className="
           absolute
@@ -35,7 +37,7 @@ export function AboutSection() {
           w-[500px]
           h-[500px]
           rounded-full
-          bg-orange-200/40
+          bg-sky-300/30
           blur-3xl
         "
       />
@@ -48,13 +50,10 @@ export function AboutSection() {
           w-[500px]
           h-[500px]
           rounded-full
-          bg-amber-200/40
+          bg-blue-300/20
           blur-3xl
         "
       />
-
-
-      {/* Main Container */}
 
       <main
         className="
@@ -64,8 +63,6 @@ export function AboutSection() {
           mx-auto
         "
       >
-
-        {/* Header */}
 
         <div
           className="
@@ -80,7 +77,7 @@ export function AboutSection() {
               uppercase
               tracking-[0.3em]
               font-bold
-              text-orange-500
+              text-sky-500
             "
           >
             Get to Know Me
@@ -97,7 +94,7 @@ export function AboutSection() {
             "
           >
             About
-            <span className="text-orange-500"> Me</span>
+            <span className="text-sky-500"> Me</span>
           </h1>
 
           <p
@@ -115,9 +112,6 @@ export function AboutSection() {
 
         </div>
 
-
-        {/* Introduction */}
-
         <div
           className="
             grid
@@ -127,17 +121,15 @@ export function AboutSection() {
           "
         >
 
-          {/* Who I Am */}
-
           <div
             className="
               rounded-[2rem]
               bg-white
               border
-              border-slate-200
+              border-sky-200
               p-7
               sm:p-10
-              shadow-[0_20px_50px_rgba(0,0,0,0.07)]
+              shadow-[0_20px_50px_rgba(14,116,144,0.08)]
               hover:-translate-y-1
               transition-all
               duration-300
@@ -154,7 +146,7 @@ export function AboutSection() {
                   items-center
                   justify-center
                   rounded-2xl
-                  bg-orange-500
+                  bg-sky-500
                   text-white
                   font-black
                   shadow-md
@@ -170,7 +162,7 @@ export function AboutSection() {
                     text-xs
                     uppercase
                     tracking-widest
-                    text-orange-500
+                    text-sky-500
                     font-bold
                   "
                 >
@@ -192,7 +184,6 @@ export function AboutSection() {
 
             </div>
 
-
             <p
               className="
                 text-base
@@ -203,8 +194,8 @@ export function AboutSection() {
             >
               Hello! My name is{" "}
 
-              <b className="text-orange-500">
-                Mark Degamo
+              <b className="text-sky-500">
+                James Ian
               </b>
 
               . I am a{" "}
@@ -215,11 +206,10 @@ export function AboutSection() {
 
               {" "}at{" "}
 
-              <b className="text-orange-500">
+              <b className="text-sky-500">
                 Cordova Public College
               </b>.
             </p>
-
 
             <p
               className="
@@ -238,19 +228,16 @@ export function AboutSection() {
 
           </div>
 
-
-          {/* My Focus */}
-
           <div
             className="
               relative
               overflow-hidden
               rounded-[2rem]
-              bg-slate-900
+              bg-[#061a2e]
               p-7
               sm:p-10
               text-white
-              shadow-[0_20px_50px_rgba(0,0,0,0.12)]
+              shadow-[0_20px_50px_rgba(14,116,144,0.18)]
             "
           >
 
@@ -262,7 +249,7 @@ export function AboutSection() {
                 w-48
                 h-48
                 rounded-full
-                bg-orange-500/20
+                bg-sky-400/20
               "
             />
 
@@ -278,7 +265,7 @@ export function AboutSection() {
                     items-center
                     justify-center
                     rounded-2xl
-                    bg-orange-500
+                    bg-sky-500
                     text-white
                     font-black
                   "
@@ -293,7 +280,7 @@ export function AboutSection() {
                       text-xs
                       uppercase
                       tracking-widest
-                      text-orange-400
+                      text-sky-400
                       font-bold
                     "
                   >
@@ -314,7 +301,6 @@ export function AboutSection() {
 
               </div>
 
-
               <p
                 className="
                   text-base
@@ -329,7 +315,6 @@ export function AboutSection() {
                 clean and functional websites.
               </p>
 
-
               <div
                 className="
                   mt-8
@@ -337,10 +322,10 @@ export function AboutSection() {
                   px-4
                   py-2
                   rounded-full
-                  bg-orange-500/10
+                  bg-sky-400/10
                   border
-                  border-orange-500/20
-                  text-orange-400
+                  border-sky-400/20
+                  text-sky-400
                   text-sm
                   font-bold
                 "
@@ -353,9 +338,6 @@ export function AboutSection() {
           </div>
 
         </div>
-
-
-        {/* Skills */}
 
         <div className="mt-14">
 
@@ -375,7 +357,7 @@ export function AboutSection() {
                   sm:text-sm
                   uppercase
                   tracking-[0.2em]
-                  text-orange-500
+                  text-sky-500
                   font-bold
                 "
               >
@@ -401,13 +383,12 @@ export function AboutSection() {
                 flex-1
                 h-px
                 bg-gradient-to-r
-                from-orange-400/50
+                from-sky-400/50
                 to-transparent
               "
             />
 
           </div>
-
 
           <div
             className="
@@ -432,16 +413,16 @@ export function AboutSection() {
                   rounded-2xl
                   bg-white
                   border
-                  border-slate-200
+                  border-sky-200
                   px-4
                   py-3
                   text-center
                   font-semibold
                   text-slate-700
                   shadow-sm
-                  hover:bg-orange-500
+                  hover:bg-sky-500
                   hover:text-white
-                  hover:border-orange-500
+                  hover:border-sky-500
                   hover:-translate-y-1
                   hover:shadow-lg
                   transition-all
@@ -457,19 +438,16 @@ export function AboutSection() {
 
         </div>
 
-
-        {/* Goal */}
-
         <div
           className="
             relative
             mt-14
             overflow-hidden
             rounded-[2rem]
-            bg-orange-500
+            bg-sky-500
             p-7
             sm:p-10
-            shadow-[0_20px_50px_rgba(249,115,22,0.18)]
+            shadow-[0_20px_50px_rgba(14,165,233,0.20)]
           "
         >
 
@@ -493,7 +471,7 @@ export function AboutSection() {
               w-40
               h-40
               rounded-full
-              bg-slate-900/10
+              bg-[#061a2e]/10
             "
           />
 
@@ -505,7 +483,7 @@ export function AboutSection() {
                 sm:text-sm
                 uppercase
                 tracking-[0.2em]
-                text-orange-100
+                text-sky-100
                 font-bold
               "
             >
@@ -531,7 +509,7 @@ export function AboutSection() {
                 text-base
                 sm:text-lg
                 leading-8
-                text-orange-50
+                text-sky-50
               "
             >
               My goal is to become a skilled web developer

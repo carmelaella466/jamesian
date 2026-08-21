@@ -1,4 +1,4 @@
-import mark from "@/components/images/mark.jpeg"
+import james from "@/components/images/james.jfif"
 import instagram from "@/components/images/instagram.svg"
 import facebook from "@/components/images/facebook.webp"
 import tiktok from "@/components/images/tiktok.png"
@@ -10,17 +10,17 @@ export function HomeSectiom() {
     flex
     items-center
     justify-center
-    w-10
-    h-10
-    rounded-full
+    w-11
+    h-11
+    rounded-xl
     bg-white
     border
-    border-slate-200
-    text-slate-700
+    border-sky-200
+    text-sky-600
     shadow-md
-    hover:bg-orange-500
+    hover:bg-sky-400
     hover:text-white
-    hover:border-orange-500
+    hover:border-sky-400
     hover:-translate-y-1
     transition-all
     duration-300
@@ -33,29 +33,33 @@ export function HomeSectiom() {
   return (
     <section
       className="
+      appear  
         relative
         min-h-[calc(100vh-80px)]
         overflow-hidden
-        bg-[#f7f4ef]
-        px-5
-        py-12
-        sm:px-8
-        lg:px-16
-        xl:px-24
+        bg-gradient-to-br
+        from-sky-50
+        via-white
+        to-sky-100
+        px-6
+        py-16
+        sm:px-10
+        lg:px-20
+        xl:px-32
+        flex
+        items-center
       "
     >
-
-      {/* Decorative Background */}
 
       <div
         className="
           absolute
-          -top-32
-          -left-32
-          w-[420px]
-          h-[420px]
+          -top-40
+          -right-40
+          w-[500px]
+          h-[500px]
           rounded-full
-          bg-orange-200/50
+          bg-sky-300/30
           blur-3xl
         "
       />
@@ -64,444 +68,418 @@ export function HomeSectiom() {
         className="
           absolute
           -bottom-40
-          -right-32
+          -left-40
           w-[500px]
           h-[500px]
           rounded-full
-          bg-amber-200/40
+          bg-blue-300/20
           blur-3xl
         "
       />
-
-      {/* Main Container */}
 
       <div
         className="
           relative
           z-10
+          w-full
           max-w-[1200px]
-          min-h-[650px]
           mx-auto
-          flex
+          grid
+          grid-cols-1
+          lg:grid-cols-[55%_45%]
           items-center
+          gap-12
         "
       >
 
         <div
           className="
-            w-full
-            grid
-            grid-cols-1
-            lg:grid-cols-[42%_58%]
-            gap-12
-            lg:gap-16
-            items-center
+            order-2
+            lg:order-1
+            text-center
+            lg:text-left
           "
         >
 
-          {/* IMAGE SIDE */}
+          <div
+            className="
+              inline-flex
+              items-center
+              gap-3
+              px-4
+              py-2
+              rounded-full
+              bg-sky-100
+              border
+              border-sky-200
+              text-sky-600
+              text-sm
+              font-semibold
+            "
+          >
+            <span
+              className="
+                w-2
+                h-2
+                rounded-full
+                bg-sky-500
+              "
+            />
+
+            Welcome to my portfolio
+          </div>
+
+          <h1
+            className="
+              mt-7
+              text-5xl
+              sm:text-6xl
+              lg:text-7xl
+              font-black
+              leading-tight
+              tracking-tight
+              text-slate-900
+            "
+          >
+            Hello, I'm
+
+            <span
+              className="
+                block
+                mt-2
+                text-sky-500
+              "
+            >
+              James Ian
+              <br />
+              Escabas
+            </span>
+          </h1>
+
+          <h2
+            className="
+              mt-6
+              text-xl
+              sm:text-2xl
+              font-semibold
+              text-slate-700
+            "
+          >
+            BSIT Student & Aspiring Developer
+          </h2>
+
+          <p
+            className="
+              mt-6
+              max-w-[650px]
+              mx-auto
+              lg:mx-0
+              text-base
+              sm:text-lg
+              leading-8
+              text-slate-600
+            "
+          >
+            I am a BSIT student who enjoys learning about technology,
+            building websites, and creating simple digital solutions.
+            I continue to improve my skills by working on projects
+            and exploring new ideas in web development.
+          </p>
 
           <div
             className="
-              order-1
+              mt-7
               flex
+              flex-wrap
               justify-center
               lg:justify-start
+              gap-3
             "
           >
 
+            <span
+              className="
+                px-4
+                py-2
+                rounded-lg
+                bg-sky-500
+                text-white
+                text-sm
+                font-bold
+                shadow-md
+              "
+            >
+              React
+            </span>
+
+            <span
+              className="
+                px-4
+                py-2
+                rounded-lg
+                bg-white
+                border
+                border-sky-200
+                text-slate-700
+                text-sm
+                font-semibold
+                shadow-sm
+              "
+            >
+              TypeScript
+            </span>
+
+            <span
+              className="
+                px-4
+                py-2
+                rounded-lg
+                bg-white
+                border
+                border-sky-200
+                text-slate-700
+                text-sm
+                font-semibold
+                shadow-sm
+              "
+            >
+              Web Development
+            </span>
+
+          </div>
+
+          <div
+            className="
+              mt-9
+              flex
+              flex-col
+              sm:flex-row
+              items-center
+              lg:items-start
+              gap-5
+            "
+          >
+
+            <Button
+              onClick={buttonAbout}
+              color="
+                px-7
+                py-3
+                rounded-xl
+                bg-sky-500
+                text-white
+                font-bold
+                shadow-lg
+                hover:bg-sky-600
+                hover:-translate-y-1
+                transition-all
+                duration-300
+              "
+              buttontext="Explore My Portfolio"
+            />
+
             <div
               className="
-                relative
-                w-[260px]
-                h-[330px]
-                sm:w-[320px]
-                sm:h-[400px]
-                lg:w-[350px]
-                lg:h-[440px]
+                flex
+                gap-3
               "
             >
 
-              {/* Decorative Frame */}
-
-              <div
-                className="
-                  absolute
-                  top-5
-                  left-5
-                  w-full
-                  h-full
-                  rounded-[2.5rem]
-                  border-2
-                  border-orange-400
-                "
-              />
-
-              {/* Image */}
-
-              <div
-                className="
-                  relative
-                  w-full
-                  h-full
-                  rounded-[2.5rem]
-                  overflow-hidden
-                  bg-slate-200
-                  border-8
-                  border-white
-                  shadow-[0_25px_60px_rgba(0,0,0,0.15)]
-                "
+              <a
+                href="https://www.instagram.com/prosec.jian?igsi=aDVybDlyeDRjejlh"
+                className={socialStyle}
+                aria-label="Instagram"
               >
-
                 <img
-                  src={mark}
-                  alt="Mark Degamo"
-                  className="
-                    w-full
-                    h-full
-                    object-cover
-                    hover:scale-105
-                    transition-transform
-                    duration-700
-                  "
+                  src={instagram}
+                  className="w-5 h-5"
+                  alt="Instagram"
                 />
+              </a>
 
-              </div>
-
-              {/* Floating Card */}
-
-              <div
-                className="
-                  absolute
-                  -bottom-6
-                  -right-8
-                  px-5
-                  py-4
-                  rounded-2xl
-                  bg-white
-                  border
-                  border-slate-200
-                  shadow-xl
-                "
+              <a
+                href="https://www.facebook.com/Jayms.me13
+"
+                className={socialStyle}
+                aria-label="Facebook"
               >
+                <img
+                  src={facebook}
+                  className="w-5 h-5"
+                  alt="Facebook"
+                />
+              </a>
 
-                <p
-                  className="
-                    text-xs
-                    uppercase
-                    tracking-widest
-                    text-orange-500
-                    font-bold
-                  "
-                >
-                  Currently
-                </p>
-
-                <p
-                  className="
-                    mt-1
-                    text-sm
-                    font-bold
-                    text-slate-800
-                  "
-                >
-                  Learning & Building
-                </p>
-
-              </div>
-
-              {/* Small Circle */}
-
-              <div
-                className="
-                  absolute
-                  -top-8
-                  -right-8
-                  w-16
-                  h-16
-                  rounded-full
-                  bg-orange-500
-                  shadow-lg
-                "
-              />
+              <a
+                href="https://www.tiktok.com/@jiann.me?_r=1&_d=f463m4249j5dh1&sec_uid=MS4wLjABAAAAogh-x2jiiWFe8v4F8lzWm8aO-Zx8e0A1Pbwg-E7yqBxLXAAPV7AP-DaU0Gwfcl10&share_author_id=7511330760969012242&sharer_language=en&source=h5_t&u_code=ekh800800iea76&timestamp=1787306531&user_id=7511330760969012242&sec_user_id=MS4wLjABAAAAogh-x2jiiWFe8v4F8lzWm8aO-Zx8e0A1Pbwg-E7yqBxLXAAPV7AP-DaU0Gwfcl10&item_author_type=1&utm_source=copy&utm_campaign=client_share&utm_medium=android&share_iid=7672254148909532929&share_link_id=601d04db-8f1d-4967-82f4-a585ca75892a&share_app_id=1180&ugbiz_name=ACCOUNT&ug_btm=b8727%2Cb7360&social_share_type=5&enable_checksum=1"
+                className={socialStyle}
+                aria-label="TikTok"
+              >
+                <img
+                  src={tiktok}
+                  className="w-5 h-5"
+                  alt="TikTok"
+                />
+              </a>
 
             </div>
 
           </div>
 
-
-          {/* CONTENT SIDE */}
-
           <div
             className="
-              order-2
-              text-center
-              lg:text-left
+              mt-10
+              pt-6
+              border-t
+              border-sky-200
+              flex
+              flex-wrap
+              justify-center
+              lg:justify-start
+              gap-x-8
+              gap-y-3
+              text-sm
+              text-slate-500
             "
           >
 
-            {/* Label */}
+            <span>
+              BSIT Student
+            </span>
+
+            <span>
+              Learning • Building • Growing
+            </span>
+
+          </div>
+
+        </div>
+
+        <div
+          className="
+            order-1
+            lg:order-2
+            flex
+            justify-center
+            lg:justify-end
+          "
+        >
+
+          <div
+            className="
+              relative
+              w-[260px]
+              h-[320px]
+              sm:w-[320px]
+              sm:h-[390px]
+              lg:w-[360px]
+              lg:h-[450px]
+            "
+          >
 
             <div
               className="
-                inline-flex
-                items-center
-                gap-2
-                px-4
-                py-2
-                rounded-full
-                bg-orange-100
-                text-orange-600
-                text-sm
-                font-bold
+                absolute
+                inset-[-15px]
+                rounded-[2rem]
+                border-2
+                border-sky-300
+                shadow-[0_0_60px_rgba(56,189,248,0.20)]
+              "
+            />
+
+            <div
+              className="
+                relative
+                w-full
+                h-full
+                rounded-[2rem]
+                overflow-hidden
+                bg-sky-100
+                border-8
+                border-white
+                shadow-[0_25px_60px_rgba(14,116,144,0.18)]
               "
             >
 
-              <span
+              <img
+                src={james}
+                alt="James Ian Escabas"
                 className="
-                  w-2
-                  h-2
-                  rounded-full
-                  bg-orange-500
+                  w-full
+                  h-full
+                  object-cover
+                  hover:scale-105
+                  transition-transform
+                  duration-700
                 "
               />
 
-              Welcome to My Portfolio
+              <div
+                className="
+                  absolute
+                  inset-0
+                  bg-gradient-to-t
+                  from-sky-900/30
+                  via-transparent
+                  to-transparent
+                "
+              />
 
             </div>
 
-
-            {/* Heading */}
-
-            <h1
-              className="
-                mt-7
-                text-5xl
-                sm:text-6xl
-                lg:text-7xl
-                font-black
-                leading-[0.95]
-                tracking-tight
-                text-slate-900
-              "
-            >
-
-              Hi, I'm
-
-              <span
-                className="
-                  block
-                  mt-3
-                  text-orange-500
-                "
-              >
-                Mark Degamo
-              </span>
-
-            </h1>
-
-
-            {/* Subtitle */}
-
-            <h2
-              className="
-                mt-6
-                text-xl
-                sm:text-2xl
-                font-bold
-                text-slate-700
-              "
-            >
-              BSIT Student & Future Web Developer
-            </h2>
-
-
-            {/* Description */}
-
-            <p
-              className="
-                mt-6
-                max-w-[650px]
-                mx-auto
-                lg:mx-0
-                text-base
-                sm:text-lg
-                leading-8
-                text-slate-600
-              "
-            >
-              I am passionate about technology, web development,
-              and creating useful digital experiences. I enjoy
-              learning new skills, building projects, and turning
-              simple ideas into functional websites.
-            </p>
-
-
-            {/* Skills */}
-
             <div
               className="
-                mt-7
-                flex
-                flex-wrap
-                justify-center
-                lg:justify-start
-                gap-3
+                absolute
+                -bottom-7
+                -left-8
+                px-5
+                py-4
+                rounded-2xl
+                bg-white
+                border
+                border-sky-200
+                shadow-xl
               "
             >
 
-              <span
+              <p
                 className="
-                  px-4
-                  py-2
-                  rounded-full
-                  bg-slate-900
-                  text-white
-                  text-sm
-                  font-semibold
+                  text-xs
+                  uppercase
+                  tracking-widest
+                  text-sky-500
+                  font-bold
                 "
               >
-                BSIT Student
-              </span>
+                Focus
+              </p>
 
-              <span
+              <p
                 className="
-                  px-4
-                  py-2
-                  rounded-full
-                  bg-white
-                  border
-                  border-slate-300
-                  text-slate-700
+                  mt-1
                   text-sm
-                  font-semibold
+                  font-bold
+                  text-slate-800
                 "
               >
                 Web Development
-              </span>
-
-              <span
-                className="
-                  px-4
-                  py-2
-                  rounded-full
-                  bg-white
-                  border
-                  border-slate-300
-                  text-slate-700
-                  text-sm
-                  font-semibold
-                "
-              >
-                UI Design
-              </span>
+              </p>
 
             </div>
-
-
-            {/* Buttons + Socials */}
 
             <div
               className="
-                mt-9
-                flex
-                flex-col
-                sm:flex-row
-                items-center
-                lg:items-start
-                gap-5
+                absolute
+                -top-8
+                -right-8
+                w-16
+                h-16
+                rounded-full
+                bg-sky-400
+                shadow-[0_0_35px_rgba(56,189,248,0.40)]
               "
-            >
-
-              <Button
-                onClick={buttonAbout}
-                color="
-                  px-7
-                  py-3
-                  rounded-full
-                  bg-orange-500
-                  text-white
-                  font-bold
-                  shadow-lg
-                  hover:bg-orange-600
-                  hover:-translate-y-1
-                  transition-all
-                  duration-300
-                "
-                buttontext="View My Profile"
-              />
-
-              <div className="flex gap-3">
-
-                <a
-                  href="https://www.instagram.com/supremo_dp/?hl=en"
-                  className={socialStyle}
-                  aria-label="Instagram"
-                >
-                  <img
-                    src={instagram}
-                    className="w-5 h-5"
-                    alt="Instagram"
-                  />
-                </a>
-
-                <a
-                  href="https://www.facebook.com/mark.a.degamo"
-                  className={socialStyle}
-                  aria-label="Facebook"
-                >
-                  <img
-                    src={facebook}
-                    className="w-5 h-5"
-                    alt="Facebook"
-                  />
-                </a>
-
-                <a
-                  href="https://www.tiktok.com/@bahugnwng?_r=1&_t=ZS-992ZHDWpAUD"
-                  className={socialStyle}
-                  aria-label="TikTok"
-                >
-                  <img
-                    src={tiktok}
-                    className="w-5 h-5"
-                    alt="TikTok"
-                  />
-                </a>
-
-              </div>
-
-            </div>
-
-
-            {/* Bottom Information */}
-
-            <div
-              className="
-                mt-10
-                pt-6
-                border-t
-                border-slate-300
-                flex
-                flex-wrap
-                justify-center
-                lg:justify-start
-                gap-x-8
-                gap-y-3
-                text-sm
-                text-slate-500
-              "
-            >
-
-              <span>
-                Cordova Public College
-              </span>
-
-              <span>
-                Creating • Learning • Growing
-              </span>
-
-            </div>
+            />
 
           </div>
 
@@ -512,4 +490,3 @@ export function HomeSectiom() {
     </section>
   )
 }
-

@@ -8,15 +8,15 @@ export function ContactSection() {
     py-3.5
     rounded-2xl
     border
-    border-slate-200
+    border-sky-200
     bg-white
     text-slate-800
     placeholder:text-slate-400
     outline-none
     shadow-sm
-    focus:border-orange-400
+    focus:border-sky-400
     focus:ring-2
-    focus:ring-orange-400/20
+    focus:ring-sky-400/20
     transition-all
     duration-300
   `
@@ -24,10 +24,14 @@ export function ContactSection() {
   return (
     <section
       className="
+      appears
         relative
         min-h-[calc(100vh-80px)]
         overflow-hidden
-        bg-[#f7f4ef]
+        bg-gradient-to-br
+        from-sky-50
+        via-white
+        to-sky-100
         px-5
         py-14
         pb-24
@@ -37,8 +41,6 @@ export function ContactSection() {
       "
     >
 
-      {/* Background Decorations */}
-
       <div
         className="
           absolute
@@ -47,7 +49,7 @@ export function ContactSection() {
           w-[450px]
           h-[450px]
           rounded-full
-          bg-orange-200/40
+          bg-sky-300/30
           blur-3xl
         "
       />
@@ -60,13 +62,10 @@ export function ContactSection() {
           w-[450px]
           h-[450px]
           rounded-full
-          bg-amber-200/40
+          bg-blue-300/20
           blur-3xl
         "
       />
-
-
-      {/* Main Container */}
 
       <div
         className="
@@ -76,8 +75,6 @@ export function ContactSection() {
           mx-auto
         "
       >
-
-        {/* Heading */}
 
         <div
           className="
@@ -92,7 +89,7 @@ export function ContactSection() {
               uppercase
               tracking-[0.3em]
               font-bold
-              text-orange-500
+              text-sky-500
             "
           >
             Contact Me
@@ -109,7 +106,9 @@ export function ContactSection() {
             "
           >
             Let's Start a
-            <span className="text-orange-500"> Conversation.</span>
+            <span className="text-sky-500">
+              {" "}Conversation.
+            </span>
           </h1>
 
           <p
@@ -127,9 +126,6 @@ export function ContactSection() {
 
         </div>
 
-
-        {/* Contact Layout */}
-
         <div
           className="
             grid
@@ -140,23 +136,19 @@ export function ContactSection() {
           "
         >
 
-          {/* LEFT INFORMATION */}
-
           <div
             className="
               relative
               overflow-hidden
               rounded-[2rem]
-              bg-slate-900
+              bg-[#061a2e]
               px-7
               py-10
               sm:px-10
               lg:px-12
-              shadow-[0_20px_60px_rgba(0,0,0,0.12)]
+              shadow-[0_20px_60px_rgba(14,116,144,0.18)]
             "
           >
-
-            {/* Decorative Circle */}
 
             <div
               className="
@@ -166,7 +158,7 @@ export function ContactSection() {
                 w-52
                 h-52
                 rounded-full
-                bg-orange-500
+                bg-sky-400
                 opacity-20
               "
             />
@@ -179,11 +171,10 @@ export function ContactSection() {
                 w-64
                 h-64
                 rounded-full
-                bg-orange-400
+                bg-blue-400
                 opacity-10
               "
             />
-
 
             <div className="relative z-10">
 
@@ -193,7 +184,7 @@ export function ContactSection() {
                   uppercase
                   tracking-[0.25em]
                   font-bold
-                  text-orange-400
+                  text-sky-400
                 "
               >
                 Get In Touch
@@ -210,7 +201,7 @@ export function ContactSection() {
                 "
               >
                 Let's
-                <span className="block text-orange-400">
+                <span className="block text-sky-400">
                   Connect.
                 </span>
               </h2>
@@ -221,17 +212,14 @@ export function ContactSection() {
                   text-sm
                   sm:text-base
                   leading-7
-                  text-slate-400
+                  text-slate-300
                 "
               >
-                I'm Mark Degamo, a BSIT student interested
+                I'm James Ian, a BSIT student interested
                 in web development and modern technology.
                 I enjoy learning new skills and building
                 useful digital projects.
               </p>
-
-
-              {/* Information Cards */}
 
               <div className="mt-10 space-y-4">
 
@@ -242,17 +230,19 @@ export function ContactSection() {
                     border
                     border-white/10
                     p-5
-                    hover:bg-white/10
+                    hover:bg-sky-400/10
+                    hover:border-sky-400/30
                     transition-all
                     duration-300
                   "
                 >
+
                   <p
                     className="
                       text-[10px]
                       uppercase
                       tracking-[0.2em]
-                      text-orange-400
+                      text-sky-400
                       font-bold
                     "
                   >
@@ -260,10 +250,10 @@ export function ContactSection() {
                   </p>
 
                   <p className="mt-2 text-white font-bold">
-                    Mark Degamo
+                    James Ian
                   </p>
-                </div>
 
+                </div>
 
                 <div
                   className="
@@ -272,17 +262,19 @@ export function ContactSection() {
                     border
                     border-white/10
                     p-5
-                    hover:bg-white/10
+                    hover:bg-sky-400/10
+                    hover:border-sky-400/30
                     transition-all
                     duration-300
                   "
                 >
+
                   <p
                     className="
                       text-[10px]
                       uppercase
                       tracking-[0.2em]
-                      text-orange-400
+                      text-sky-400
                       font-bold
                     "
                   >
@@ -292,8 +284,8 @@ export function ContactSection() {
                   <p className="mt-2 text-white font-bold">
                     BSIT
                   </p>
-                </div>
 
+                </div>
 
                 <div
                   className="
@@ -302,17 +294,19 @@ export function ContactSection() {
                     border
                     border-white/10
                     p-5
-                    hover:bg-white/10
+                    hover:bg-sky-400/10
+                    hover:border-sky-400/30
                     transition-all
                     duration-300
                   "
                 >
+
                   <p
                     className="
                       text-[10px]
                       uppercase
                       tracking-[0.2em]
-                      text-orange-400
+                      text-sky-400
                       font-bold
                     "
                   >
@@ -322,8 +316,8 @@ export function ContactSection() {
                   <p className="mt-2 text-white font-bold">
                     Cordova Public College
                   </p>
-                </div>
 
+                </div>
 
                 <div
                   className="
@@ -332,17 +326,19 @@ export function ContactSection() {
                     border
                     border-white/10
                     p-5
-                    hover:bg-white/10
+                    hover:bg-sky-400/10
+                    hover:border-sky-400/30
                     transition-all
                     duration-300
                   "
                 >
+
                   <p
                     className="
                       text-[10px]
                       uppercase
                       tracking-[0.2em]
-                      text-orange-400
+                      text-sky-400
                       font-bold
                     "
                   >
@@ -352,6 +348,7 @@ export function ContactSection() {
                   <p className="mt-2 text-white font-bold">
                     Web Development
                   </p>
+
                 </div>
 
               </div>
@@ -360,20 +357,17 @@ export function ContactSection() {
 
           </div>
 
-
-          {/* RIGHT FORM */}
-
           <div
             className="
               rounded-[2rem]
               bg-white
               border
-              border-slate-200
+              border-sky-200
               px-7
               py-10
               sm:px-10
               lg:px-12
-              shadow-[0_20px_60px_rgba(0,0,0,0.08)]
+              shadow-[0_20px_60px_rgba(14,116,144,0.10)]
             "
           >
 
@@ -404,9 +398,6 @@ export function ContactSection() {
 
             </div>
 
-
-            {/* Form */}
-
             <form
               className="
                 mt-8
@@ -415,8 +406,6 @@ export function ContactSection() {
                 gap-5
               "
             >
-
-              {/* Name */}
 
               <div
                 className="
@@ -449,7 +438,6 @@ export function ContactSection() {
 
                 </div>
 
-
                 <div>
 
                   <label
@@ -474,9 +462,6 @@ export function ContactSection() {
 
               </div>
 
-
-              {/* Email */}
-
               <div>
 
                 <label
@@ -498,9 +483,6 @@ export function ContactSection() {
                 />
 
               </div>
-
-
-              {/* Subject */}
 
               <div>
 
@@ -524,9 +506,6 @@ export function ContactSection() {
 
               </div>
 
-
-              {/* Message */}
-
               <div>
 
                 <label
@@ -548,9 +527,6 @@ export function ContactSection() {
                 />
 
               </div>
-
-
-              {/* Submit Button */}
 
               <div className="pt-2">
 

@@ -18,11 +18,11 @@ export function Navbar() {
         z-50
         w-full
         h-20
-        bg-[#f7f4ef]/95
+        bg-white/95
         backdrop-blur-xl
         border-b
-        border-slate-200
-        shadow-[0_4px_20px_rgba(0,0,0,0.08)]
+        border-sky-100
+        shadow-[0_4px_20px_rgba(14,165,233,0.10)]
       "
     >
 
@@ -39,8 +39,6 @@ export function Navbar() {
           justify-between
         "
       >
-
-        {/* Logo */}
 
         <Link
           to="/"
@@ -65,29 +63,27 @@ export function Navbar() {
               w-10
               h-10
               rounded-2xl
-              bg-orange-500
+              bg-sky-500
               text-white
               text-sm
               font-black
               shadow-lg
+              shadow-sky-500/20
               group-hover:rotate-6
               group-hover:scale-105
               transition-all
               duration-300
             "
           >
-            MD
+            JI
           </span>
 
           <span>
-            Mark
-            <span className="text-orange-500">.</span>
+            James
+            <span className="text-sky-500"> Ian</span>
           </span>
 
         </Link>
-
-
-        {/* Navigation */}
 
         <div
           className="
@@ -123,13 +119,14 @@ export function Navbar() {
                     isActive
                       ? `
                         text-white
-                        bg-orange-500
+                        bg-sky-500
                         shadow-md
+                        shadow-sky-500/20
                       `
                       : `
                         text-slate-600
-                        hover:text-orange-500
-                        hover:bg-orange-100
+                        hover:text-sky-600
+                        hover:bg-sky-50
                       `
                   }
                 `}

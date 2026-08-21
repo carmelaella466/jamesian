@@ -46,21 +46,22 @@ export function Footer() {
 
         <p
           className="
-            text-slate-500
+           
             text-xs
             sm:text-sm
             font-medium
+            text-blue-500
           "
         >
           © 2026{" "}
 
           <span
             className="
-              text-orange-500
+              text-gray-900
               font-bold
             "
           >
-            Mark Degamo
+            James Ian
           </span>
         </p>
 
@@ -69,7 +70,7 @@ export function Footer() {
 
         <p
           className="
-            text-slate-500
+            text-blue-500
             text-xs
             sm:text-sm
             font-medium
@@ -91,7 +92,7 @@ export function Footer() {
 
           <span
             className="
-              text-orange-500
+              text-gray-900
               mx-2
               font-bold
             "
